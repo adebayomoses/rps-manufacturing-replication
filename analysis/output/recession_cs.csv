@@ -1,0 +1,4 @@
+variant,Mfg employment,EI employment,Real mfg GDP,Real EI GDP,Industrial price
+baseline,-0.078 (0.039) pre 0.034,-0.078 (0.050) pre 0.048,-0.069 (0.059) pre 0.031,-0.163 (0.089) pre 0.056,-0.002 (0.036) pre -0.001
+drop_2007_09_cohorts,-0.090 (0.047) pre 0.022,-0.090 (0.066) pre 0.033,-0.097 (0.075) pre 0.021,-0.237 (0.097) pre -0.043,-0.019 (0.039) pre -0.039
+exposure_covariates,-0.107 (0.039) pre 0.041,-0.100 (0.055) pre 0.068,-0.064 (0.056) pre 0.043,-0.139 (0.110) pre 0.075,-0.014 (0.038) pre 0.005

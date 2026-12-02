@@ -1,0 +1,37 @@
+== Table A3: state and year FE plus state linear trends ==
+                          a3.1          a3.2          a3.3          a3.4
+Dependent Var.:         l_pind         l_mfg          l_ei         l_oth
+                                                                        
+rps_adoption    0.073* (0.030) 0.005 (0.014) 0.024 (0.018) 0.002 (0.015)
+Fixed-Effects:  -------------- ------------- ------------- -------------
+state                      Yes           Yes           Yes           Yes
+year                       Yes           Yes           Yes           Yes
+Varying Slopes: -------------- ------------- ------------- -------------
+year (state)               Yes           Yes           Yes           Yes
+_______________ ______________ _____________ _____________ _____________
+S.E.: Clustered      by: state     by: state     by: state     by: state
+Observations             1,536         1,635         1,635         1,635
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Nominal target per 10 pp, with trends:
+                         a3n.1         a3n.2          a3n.3         a3n.4
+Dependent Var.:         l_pind         l_mfg           l_ei         l_oth
+                                                                         
+nominal10       -0.021 (0.025) 0.010 (0.015) -0.005 (0.010) 0.014 (0.018)
+Fixed-Effects:  -------------- ------------- -------------- -------------
+state                      Yes           Yes            Yes           Yes
+year                       Yes           Yes            Yes           Yes
+Varying Slopes: -------------- ------------- -------------- -------------
+year (state)               Yes           Yes            Yes           Yes
+_______________ ______________ _____________ ______________ _____________
+S.E.: Clustered      by: state     by: state      by: state     by: state
+Observations             1,517         1,614          1,614         1,614
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Pre-1997 trend in log manufacturing employment, later adopters vs never:
+                    Estimate  Std. Error   t value     Pr(>|t|)
+g > 0::TRUE:year -0.02258395 0.006225099 -3.627886 0.0006910458
+attr(,"vcov_type")
+[1] "Clustered (state)"

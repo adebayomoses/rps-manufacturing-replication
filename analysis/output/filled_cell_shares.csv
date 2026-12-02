@@ -1,0 +1,13 @@
+ind_group,rps_group,cells,employment
+energy-intensive,adopting,0.712639187341278,0.488148592221579
+energy-intensive,excluded (Iowa),0.786195286195286,0.903478205341055
+energy-intensive,never-adopting,0.700134952766532,0.705129412381561
+manufacturing (total),adopting,0.0542098066028521,0.000887286130217373
+manufacturing (total),excluded (Iowa),0.00336700336700337,0.000525217768995055
+manufacturing (total),never-adopting,0.0709851551956815,0.00352049918485411
+other manufacturing,adopting,0.748486032428209,0.481240119659582
+other manufacturing,excluded (Iowa),0.786195286195286,0.85966710200977
+other manufacturing,never-adopting,0.753171390013495,0.690770346346886
+three-digit subsector,adopting,0.214053153982828,0.0764492102297447
+three-digit subsector,excluded (Iowa),0.261263427930095,0.243228194798804
+three-digit subsector,never-adopting,0.21953601953602,0.162211326693371

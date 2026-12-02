@@ -1,0 +1,17 @@
+term,estimate,std.error,conf.low,conf.high,sample,industry,unit_trends,msg
+treat,-0.118666387211836,0.0243893979362599,-0.166469607166905,-0.0708631672567664,clean,manufacturing,FALSE,
+error,,,,,clean,manufacturing,TRUE,"'a' is computationally singular, min(d)/max(d)=3.49924e-20, d=abs(diag(U))"
+treat,-0.198181489793599,0.0434538726265291,-0.283351080141596,-0.113011899445602,clean,energy_intensive,FALSE,
+error,,,,,clean,energy_intensive,TRUE,"'a' is computationally singular, min(d)/max(d)=3.49924e-20, d=abs(diag(U))"
+treat,-0.0562856007115497,0.0273641946218785,-0.109919422170432,-0.00265177925266787,clean,other_manufacturing,FALSE,
+error,,,,,clean,other_manufacturing,TRUE,"'a' is computationally singular, min(d)/max(d)=3.49924e-20, d=abs(diag(U))"
+treat,-0.237161954082793,0.0783130327824181,-0.390655498336332,-0.0836684098292533,clean,331,FALSE,
+error,,,,,clean,331,TRUE,"'a' is computationally singular, min(d)/max(d)=3.49924e-20, d=abs(diag(U))"
+treat,-0.0637544107363264,0.0497312910193952,-0.161227741134341,0.0337189196616883,all,manufacturing,FALSE,
+error,,,,,all,manufacturing,TRUE,"'a' is computationally singular, min(d)/max(d)=1.25261e-21, d=abs(diag(U))"
+treat,-0.0900156530622852,0.0469787695105,-0.182094041302865,0.00206273517829475,all,energy_intensive,FALSE,
+error,,,,,all,energy_intensive,TRUE,"'a' is computationally singular, min(d)/max(d)=1.25261e-21, d=abs(diag(U))"
+treat,-0.0327701459648131,0.0525063531363929,-0.135682598112143,0.070142306182517,all,other_manufacturing,FALSE,
+error,,,,,all,other_manufacturing,TRUE,"'a' is computationally singular, min(d)/max(d)=1.25261e-21, d=abs(diag(U))"
+treat,-0.169819634747994,0.0666185689528242,-0.30039202989553,-0.0392472396004589,all,331,FALSE,
+error,,,,,all,331,TRUE,"'a' is computationally singular, min(d)/max(d)=1.25261e-21, d=abs(diag(U))"

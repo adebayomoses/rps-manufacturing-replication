@@ -1,0 +1,26 @@
+Size-class records: 75662  years: 1998-2022 
+    year    est  small   mid large
+   <int>  <num>  <num> <num> <num>
+1:  1998 366063 244754 86024 35285
+2:  2007 331348 228381 74451 28516
+3:  2016 291531 202201 64534 24796
+4:  2017 290668 190662 58213 21936
+5:  2022 285197 185129 57869 22566
+NA small/mid: 7664 10153 
+Missing size classes in 1998-2016 sample: 0 
+Clean pairs: 345 
+
+== Clean-pair imputation by establishment size ==
+l_est    trends=FALSE ATT =  -0.059 (boot SE 0.017)
+l_est    trends=TRUE  ATT =  -0.044 (boot SE 0.041)
+l_small  trends=FALSE ATT =  -0.078 (boot SE 0.023)
+l_small  trends=TRUE  ATT =  -0.012 (boot SE 0.048)
+l_mid    trends=FALSE ATT =  -0.025 (boot SE 0.028)
+l_mid    trends=TRUE  ATT =  -0.079 (boot SE 0.057)
+l_large  trends=FALSE ATT =  -0.042 (boot SE 0.027)
+l_large  trends=TRUE  ATT =   0.027 (boot SE 0.044)
+
+== Clean-pair event study leads (pair x year FE) ==
+l_small  DiD -0.078 (0.024); leads joint p = 0.218
+l_mid    DiD -0.026 (0.031); leads joint p = 0.082
+l_large  DiD -0.034 (0.026); leads joint p = 0.469

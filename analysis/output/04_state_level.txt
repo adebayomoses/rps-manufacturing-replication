@@ -1,0 +1,61 @@
+States: 50  adopters: 32  never: 18 
+
+== Table A1: TWFE, state and year FE, cluster by state ==
+                         a1.1          a1.2            a1.3           a1.4
+Dependent Var.:        l_pind        l_pres           l_mfg           l_ei
+                                                                          
+rps_adoption    0.016 (0.029) 0.023 (0.022) -0.096* (0.037) -0.082 (0.050)
+Fixed-Effects:  ------------- ------------- --------------- --------------
+state                     Yes           Yes             Yes            Yes
+year                      Yes           Yes             Yes            Yes
+_______________ _____________ _____________ _______________ ______________
+S.E.: Clustered     by: state     by: state       by: state      by: state
+Observations            1,536         1,536           1,635          1,635
+
+                           a1.5
+Dependent Var.:           l_oth
+                               
+rps_adoption    -0.096* (0.036)
+Fixed-Effects:  ---------------
+state                       Yes
+year                        Yes
+_______________ _______________
+S.E.: Clustered       by: state
+Observations              1,635
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Nominal target per 10 pp:
+                         a1n.1         a1n.2           a1n.3          a1n.4
+Dependent Var.:         l_pind        l_pres           l_mfg           l_ei
+                                                                           
+nominal10       -0.016 (0.025) 0.007 (0.016) -0.053* (0.024) -0.041 (0.030)
+Fixed-Effects:  -------------- ------------- --------------- --------------
+state                      Yes           Yes             Yes            Yes
+year                       Yes           Yes             Yes            Yes
+_______________ ______________ _____________ _______________ ______________
+S.E.: Clustered      by: state     by: state       by: state      by: state
+Observations             1,517         1,517           1,614          1,614
+
+                          a1n.5
+Dependent Var.:           l_oth
+                               
+nominal10       -0.054* (0.024)
+Fixed-Effects:  ---------------
+state                       Yes
+year                        Yes
+_______________ _______________
+S.E.: Clustered       by: state
+Observations              1,614
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+== Table A2: Callaway-Sant'Anna, never-treated controls ==
+l_pind  ATT =  -0.016 (SE 0.034)  95% CI [-0.082, 0.051]  mean pre-period = -0.004
+        effect at e = 5: 0.014 (0.038); e = 10: 0.004 (0.054)
+l_mfg   ATT =  -0.078 (SE 0.036)  95% CI [-0.149, -0.007]  mean pre-period = 0.034
+        effect at e = 5: -0.055 (0.026); e = 10: -0.085 (0.044)
+l_ei    ATT =  -0.078 (SE 0.051)  95% CI [-0.178, 0.021]  mean pre-period = 0.048
+        effect at e = 5: -0.030 (0.034); e = 10: -0.087 (0.055)
+l_oth   ATT =  -0.074 (SE 0.039)  95% CI [-0.151, 0.002]  mean pre-period = 0.029
+        effect at e = 5: -0.058 (0.027); e = 10: -0.079 (0.042)

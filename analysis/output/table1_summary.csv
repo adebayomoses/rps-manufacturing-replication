@@ -1,0 +1,21 @@
+Variable,Years,Adopting states,Never-adopting states,N (state-years)
+Panel A. State-year panel,"","","",""
+Manufacturing employment (thousands),1990–2022,316.2 (331.9),198.4 (158.3),"1,635"
+Energy-intensive employment (thousands),1990–2022,52.3 (53.9),34.9 (29.8),"1,635"
+Energy-intensive share of manufacturing employment (%),1990–2022,17.0 (6.1),17.1 (8.7),"1,635"
+Real manufacturing GDP (billion 2017 $),1997–2025,45.8 (55.9),26.4 (23.2),"1,450"
+Manufacturing share of state GDP (%),1997–2025,9.9 (4.7),12.4 (5.8),"1,450"
+"Industrial electricity price (cents/kWh, nominal)",1990–2025,7.54 (3.95),5.76 (2.36),"1,800"
+Industrial electricity sales (TWh),2001–2025,19.5 (23.4),19.6 (13.0),"1,250"
+RPS in force (share of state-years),1990–2025,0.56 (0.50),0.00 (0.00),"1,800"
+Nominal RPS target (% of sales),1990–2025,6.6 (10.5),0.0 (0.0),"1,777"
+Panel B. Border-pair panel (county-pair-years),"",RPS in force,No RPS,N (county-pair-years)
+County manufacturing employment,1990–2022,5677 (12610),4368 (13277),"86,309"
+County energy-intensive employment,1990–2022,1058 (2443),855 (2541),"86,309"
+County manufacturing establishments,1998–2022,157.4 (364.9),73.7 (252.9),"65,381"
+Panel C. Sample sizes,"","","",""
+States and DC (Iowa excluded: adopted 1983),"",32,18,50
+County pairs on state borders,"","","","1,308"
+Pairs whose two states differ in RPS status in some year,"","","",940
+State borders (segments),"","","",112
+Counties in border pairs,"","","","1,184"

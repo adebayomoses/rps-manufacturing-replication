@@ -1,0 +1,18 @@
+clean  manufacturing        trends=FALSE ATT =  -0.119 (SE 0.024)
+clean  manufacturing        trends=TRUE  ATT =      NA (SE NA)
+clean  energy_intensive     trends=FALSE ATT =  -0.198 (SE 0.043)
+clean  energy_intensive     trends=TRUE  ATT =      NA (SE NA)
+clean  other_manufacturing  trends=FALSE ATT =  -0.056 (SE 0.027)
+clean  other_manufacturing  trends=TRUE  ATT =      NA (SE NA)
+clean  331                  trends=FALSE ATT =  -0.237 (SE 0.078)
+clean  331                  trends=TRUE  ATT =      NA (SE NA)
+all    manufacturing        trends=FALSE ATT =  -0.064 (SE 0.050)
+all    manufacturing        trends=TRUE  ATT =      NA (SE NA)
+all    energy_intensive     trends=FALSE ATT =  -0.090 (SE 0.047)
+all    energy_intensive     trends=TRUE  ATT =      NA (SE NA)
+all    other_manufacturing  trends=FALSE ATT =  -0.033 (SE 0.053)
+all    other_manufacturing  trends=TRUE  ATT =      NA (SE NA)
+all    331                  trends=FALSE ATT =  -0.170 (SE 0.067)
+all    331                  trends=TRUE  ATT =      NA (SE NA)
+
+== Event study: clean pairs, energy-intensive and manufacturing ==

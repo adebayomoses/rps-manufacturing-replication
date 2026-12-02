@@ -1,0 +1,127 @@
+Clean pairs: 411  borders: 36  treated states: 16 
+     state event_year
+    <char>      <int>
+ 1:     NV       1997
+ 2:     TX       1999
+ 3:     CO       2004
+ 4:     NM       2004
+ 5:     MT       2005
+ 6:     AZ       2006
+ 7:     WA       2006
+ 8:     IL       2007
+ 9:     MN       2007
+10:     NC       2007
+11:     OR       2007
+12:     MI       2008
+13:     MO       2008
+14:     OH       2008
+15:     KS       2009
+16:     WV       2009
+
+== Table B7: clean-pair DiD (treated x post) ==
+                                        manufacturing   energy_intens..
+Dependent Var.:                                    ly                ly
+                                                                       
+I(treated  x  (year >= event_year))   -0.125. (0.062)   -0.202* (0.098)
+Fixed-Effects:                        ---------------   ---------------
+geoid                                             Yes               Yes
+pair_id-year                                      Yes               Yes
+___________________________________   _______________   _______________
+S.E.: Clustered                     by: state & bord. by: state & bord.
+Observations                                   27,126            27,126
+
+                                       other_manufa..               331
+Dependent Var.:                                    ly                ly
+                                                                       
+I(treated  x  (year >= event_year))    -0.060 (0.081)   -0.227* (0.100)
+Fixed-Effects:                         --------------   ---------------
+geoid                                             Yes               Yes
+pair_id-year                                      Yes               Yes
+___________________________________    ______________   _______________
+S.E.: Clustered                     by: state & bord. by: state & bord.
+Observations                                   27,126            27,126
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+== Joint test that all leads are zero ==
+manufacturing        F = 1.51, p = 0.204
+energy_intensive     F = 1.97, p = 0.093
+other_manufacturing  F = 1.13, p = 0.371
+331                  F = 4.81, p = 0.001
+
+== Table B8: robustness, all manufacturing and primary metals ==
+
+-- manufacturing --
+                         baseline           to_2016        no_imputed
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption       -0.071 (0.045)    -0.056 (0.046)    -0.068 (0.045)
+Fixed-Effects:     --------------    --------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________    ______________    ______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            70,632            84,714
+
+                  first_complia..         from_1998    establishments
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption      -0.077. (0.045)    -0.050 (0.042)   -0.041* (0.018)
+Fixed-Effects:    ---------------    --------------   ---------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________   _______________    ______________   _______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            65,362            65,362
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- energy_intensive --
+                         baseline           to_2016        no_imputed
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption       -0.062 (0.057)    -0.057 (0.062)    -0.056 (0.059)
+Fixed-Effects:     --------------    --------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________    ______________    ______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            70,632            72,572
+
+                   first_compli..         from_1998    establishments
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption       -0.058 (0.054)    -0.047 (0.052)    0.0002 (0.022)
+Fixed-Effects:     --------------    --------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________    ______________    ______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            65,362            65,362
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- 331 --
+                         baseline           to_2016        no_imputed
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption      -0.180* (0.075)   -0.172* (0.070)   -0.170* (0.069)
+Fixed-Effects:    ---------------   ---------------   ---------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________   _______________   _______________   _______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            70,632            79,736
+
+                  first_complia..         from_1998    establishments
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption      -0.180* (0.085)   -0.131. (0.073)    -0.009 (0.020)
+Fixed-Effects:    ---------------   ---------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________   _______________   _______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            65,362            65,362
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

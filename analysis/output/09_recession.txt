@@ -1,0 +1,61 @@
+Adoption cohorts 2007-2009: IL KS MI MN MO NC NH OH OR WV 
+
+== Table R1: TWFE, state + year FE ==
+                variant  Mfg employment   EI employment   Real mfg GDP
+                 <char>          <char>          <char>         <char>
+1:             baseline -0.096* (0.037)  -0.082 (0.050) -0.060 (0.050)
+2: drop_2007_09_cohorts -0.115* (0.047) -0.104+ (0.061) -0.099 (0.062)
+3:   drop_2008_11_years -0.100* (0.037)  -0.086 (0.052) -0.060 (0.053)
+4:    exposure_controls -0.117* (0.036) -0.109* (0.054) -0.074 (0.046)
+       Real EI GDP Industrial price
+            <char>           <char>
+1: -0.129* (0.058)    0.019 (0.030)
+2: -0.182* (0.072)    0.029 (0.041)
+3: -0.135* (0.063)    0.016 (0.033)
+4: -0.142* (0.066)   -0.007 (0.027)
+
+== Table R2: TWFE + state trends ==
+                variant Mfg employment EI employment   Real mfg GDP
+                 <char>         <char>        <char>         <char>
+1:             baseline  0.005 (0.014) 0.024 (0.018) -0.011 (0.026)
+2: drop_2007_09_cohorts  0.004 (0.018) 0.035 (0.024) -0.031 (0.037)
+3:   drop_2008_11_years  0.010 (0.013) 0.028 (0.020)  0.006 (0.026)
+4:    exposure_controls -0.003 (0.014) 0.015 (0.019) -0.008 (0.026)
+      Real EI GDP Industrial price
+           <char>           <char>
+1: -0.028 (0.036)   0.059* (0.028)
+2: -0.050 (0.052)   0.065+ (0.037)
+3: -0.011 (0.035)   0.061* (0.030)
+4: -0.026 (0.040)    0.034 (0.026)
+
+== Table R3: Callaway-Sant'Anna ATT, never-treated controls ==
+                variant           Mfg employment            EI employment
+                 <char>                   <char>                   <char>
+1:             baseline -0.078 (0.039) pre 0.034 -0.078 (0.050) pre 0.048
+2: drop_2007_09_cohorts -0.090 (0.047) pre 0.022 -0.090 (0.066) pre 0.033
+3:  exposure_covariates -0.107 (0.039) pre 0.041 -0.100 (0.055) pre 0.068
+               Real mfg GDP               Real EI GDP          Industrial price
+                     <char>                    <char>                    <char>
+1: -0.069 (0.059) pre 0.031  -0.163 (0.089) pre 0.056 -0.002 (0.036) pre -0.001
+2: -0.097 (0.075) pre 0.021 -0.237 (0.097) pre -0.043 -0.019 (0.039) pre -0.039
+3: -0.064 (0.056) pre 0.043  -0.139 (0.110) pre 0.075  -0.014 (0.038) pre 0.005
+
+== Table R4: border pairs ==
+                             variant             mfg              ei
+                              <char>          <char>          <char>
+1:               All pairs, baseline  -0.071 (0.045)  -0.063 (0.057)
+2:   All pairs, drop 2007-09 cohorts   0.008 (0.085)  -0.050 (0.095)
+3:           All pairs, drop 2008-11 -0.078+ (0.046)  -0.058 (0.058)
+4:      All pairs, exposure controls -0.081+ (0.043)  -0.077 (0.056)
+5:             Clean pairs, baseline -0.125+ (0.062) -0.202* (0.098)
+6: Clean pairs, drop 2007-09 cohorts  -0.064 (0.059) -0.249* (0.115)
+7:    Clean pairs, exposure controls -0.123+ (0.063) -0.192* (0.091)
+         mfg_trend        ei_trend
+            <char>          <char>
+1:   0.001 (0.031)  -0.007 (0.040)
+2:  -0.019 (0.058)  -0.009 (0.074)
+3:  -0.002 (0.027)   0.001 (0.040)
+4:  -0.003 (0.032)  -0.006 (0.041)
+5:  -0.045 (0.040) -0.177* (0.086)
+6: -0.134* (0.061)  -0.151 (0.140)
+7:  -0.046 (0.041) -0.173+ (0.086)

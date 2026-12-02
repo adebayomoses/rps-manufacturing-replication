@@ -1,0 +1,42 @@
+== A. Filled cells, 2017-2022 ==
+cells = share of county-industry-years flagged emp_imputed; employment = share of employment in flagged county-years.
+
+                ind_group       rps_group   cells employment
+                   <char>          <char>   <num>      <num>
+ 1:      energy-intensive        adopting 0.71264   0.488149
+ 2:      energy-intensive excluded (Iowa) 0.78620   0.903478
+ 3:      energy-intensive  never-adopting 0.70013   0.705129
+ 4: manufacturing (total)        adopting 0.05421   0.000887
+ 5: manufacturing (total) excluded (Iowa) 0.00337   0.000525
+ 6: manufacturing (total)  never-adopting 0.07099   0.003520
+ 7:   other manufacturing        adopting 0.74849   0.481240
+ 8:   other manufacturing excluded (Iowa) 0.78620   0.859667
+ 9:   other manufacturing  never-adopting 0.75317   0.690770
+10: three-digit subsector        adopting 0.21405   0.076449
+11: three-digit subsector excluded (Iowa) 0.26126   0.243228
+12: three-digit subsector  never-adopting 0.21954   0.162211
+
+By year, energy-intensive:
+Key: <year>
+    year adopting excluded (Iowa) never-adopting
+   <int>    <num>           <num>          <num>
+1:  2017    0.751           0.848          0.732
+2:  2018    0.708           0.778          0.691
+3:  2019    0.707           0.788          0.692
+4:  2020    0.703           0.768          0.697
+5:  2021    0.705           0.768          0.693
+6:  2022    0.703           0.768          0.695
+
+== B. Border estimates dropping filled county-years ==
+               [,1]                      [,2]                     
+industry       "manufacturing"           "energy_intensive"       
+pair_fe_all    "-0.071 (0.045) n=86,290" "-0.063 (0.057) n=86,290"
+pair_fe_nofill "-0.068 (0.045) n=84,714" "-0.056 (0.059) n=72,572"
+trends_all     "0.001 (0.031) n=86,290"  "-0.007 (0.040) n=86,290"
+trends_nofill  "0.007 (0.028) n=84,714"  "0.008 (0.046) n=72,572" 
+               [,3]                      
+industry       "331"                     
+pair_fe_all    "-0.180* (0.076) n=86,290"
+pair_fe_nofill "-0.170* (0.069) n=79,736"
+trends_all     "-0.033 (0.048) n=86,290" 
+trends_nofill  "-0.033 (0.050) n=79,736" 

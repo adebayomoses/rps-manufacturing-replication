@@ -1,0 +1,76 @@
+== Wild cluster bootstrap, state level (999 draws, 50 state clusters) ==
+     level   outcome trends estimate     se p_cluster p_wild     B clusters
+    <char>    <char> <lgcl>    <num>  <num>     <num>  <num> <num>    <int>
+ 1:  state     l_mfg  FALSE -0.09580 0.0367    0.0121  0.015   999       50
+ 2:  state     l_mfg   TRUE  0.00497 0.0136    0.7159  0.685   999       50
+ 3:  state      l_ei  FALSE -0.08212 0.0498    0.1056  0.118   999       50
+ 4:  state      l_ei   TRUE  0.02399 0.0178    0.1835  0.189   999       50
+ 5:  state l_gdp_mfg  FALSE -0.06046 0.0499    0.2317  0.221   999       50
+ 6:  state l_gdp_mfg   TRUE -0.01061 0.0258    0.6827  0.697   999       50
+ 7:  state  l_gdp_ei  FALSE -0.12922 0.0583    0.0312  0.023   999       50
+ 8:  state  l_gdp_ei   TRUE -0.02832 0.0358    0.4324  0.440   999       50
+ 9:  state    l_pind  FALSE  0.01859 0.0303    0.5417  0.551   999       50
+10:  state    l_pind   TRUE  0.05865 0.0278    0.0400  0.040   999       50
+        n
+    <int>
+ 1:  1635
+ 2:  1635
+ 3:  1635
+ 4:  1635
+ 5:  1450
+ 6:  1450
+ 7:  1450
+ 8:  1450
+ 9:  1800
+10:  1800
+
+== Wild cluster bootstrap, border pairs (499 draws, state clusters) ==
+    level          outcome trends estimate     se p_cluster p_wild     B
+   <char>           <char> <lgcl>    <num>  <num>     <num>  <num> <num>
+1: border    manufacturing  FALSE -0.07070 0.0452     0.124  0.142   499
+2: border    manufacturing   TRUE  0.00123 0.0309     0.968  0.976   499
+3: border energy_intensive  FALSE -0.06251 0.0537     0.250  0.248   499
+4: border energy_intensive   TRUE -0.00749 0.0386     0.847  0.846   499
+   clusters     n
+      <int> <int>
+1:       49 86290
+2:       49 86290
+3:       49 86290
+4:       49 86290
+
+== Minimum detectable effects (80% power, 5% test: 2.8 x SE) ==
+      outcome trends     se mde_logpts mde_pct mde_units
+       <char> <lgcl>  <num>      <num>   <num>     <num>
+ 1:     l_mfg  FALSE 0.0367     0.1029   -9.78    825509
+ 2:     l_mfg   TRUE 0.0136     0.0380   -3.73    314611
+ 3:      l_ei  FALSE 0.0498     0.1395  -13.02    188816
+ 4:      l_ei   TRUE 0.0178     0.0498   -4.86     70453
+ 5: l_gdp_mfg  FALSE 0.0499     0.1398  -13.05    231238
+ 6: l_gdp_mfg   TRUE 0.0258     0.0723   -6.97    123570
+ 7:  l_gdp_ei  FALSE 0.0583     0.1631  -15.05        NA
+ 8:  l_gdp_ei   TRUE 0.0358     0.1002   -9.53        NA
+ 9:    l_pind  FALSE 0.0303     0.0847   -8.12        NA
+10:    l_pind   TRUE 0.0278     0.0778   -7.49        NA
+
+== HonestDiD bounds (linear pre-trend, M = 0) in jobs and dollars ==
+                outcome lb_pct ub_pct max_loss_units
+                 <char>  <num>  <num>          <num>
+1:          State l_mfg  -3.17   6.32         267936
+2:           State l_ei  -1.86  11.94          26969
+3:          State l_oth  -4.39   5.18             NA
+4:    State l_pind_2025  -1.72  16.75             NA
+5: State l_gdp_mfg_2025  -4.48  15.68          79339
+6:  State l_gdp_ei_2025 -12.54  29.10             NA
+Units: jobs for employment, $ million (2017) for real GDP.
+
+== Benchmark: employment effect implied by the price effect ==
+Key: <price_effect, elasticity>
+   price_effect elasticity implied_emp_pct implied_jobs
+          <num>      <num>           <num>        <num>
+1:        0.034       -0.5           -1.70      -143534
+2:        0.034       -0.2           -0.68       -57414
+3:        0.034       -0.1           -0.34       -28707
+4:        0.059       -0.5           -2.95      -249075
+5:        0.059       -0.2           -1.18       -99630
+6:        0.059       -0.1           -0.59       -49815
+Compare with the MDE for manufacturing employment with state trends: -3.73 %

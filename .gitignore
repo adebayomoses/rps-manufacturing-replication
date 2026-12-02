@@ -1,0 +1,11 @@
+# API keys and local settings
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large or regenerated files
+data/cbp_raw/*.zip
+analysis/output/*.rds
+analysis/output/*.err
+*.Rcheck/

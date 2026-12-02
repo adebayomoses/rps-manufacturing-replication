@@ -1,0 +1,45 @@
+clean  manufacturing     trends=FALSE ATT =  -0.119 (boot SE 0.060)  n = 7130
+clean  manufacturing     trends=TRUE  ATT =   0.201 (boot SE 0.129)  n = 7130
+clean  energy_intensive  trends=FALSE ATT =  -0.198 (boot SE 0.094)  n = 7130
+clean  energy_intensive  trends=TRUE  ATT =   0.149 (boot SE 0.184)  n = 7130
+clean  331               trends=FALSE ATT =  -0.237 (boot SE 0.103)  n = 7130
+clean  331               trends=TRUE  ATT =  -0.122 (boot SE 0.219)  n = 7130
+all    manufacturing     trends=FALSE ATT =  -0.064 (boot SE 0.052)  n = 9918
+all    manufacturing     trends=TRUE  ATT =   0.155 (boot SE 0.091)  n = 9918
+all    energy_intensive  trends=FALSE ATT =  -0.090 (boot SE 0.076)  n = 9918
+all    energy_intensive  trends=TRUE  ATT =   0.150 (boot SE 0.125)  n = 9918
+all    331               trends=FALSE ATT =  -0.170 (boot SE 0.081)  n = 9918
+all    331               trends=TRUE  ATT =   0.003 (boot SE 0.160)  n = 9918
+
+Clean pairs, effect by year since adoption (point estimates):
+Key: <rel>
+      rel 331_FALSE 331_TRUE energy_intensive_FALSE energy_intensive_TRUE
+    <int>     <num>    <num>                  <num>                 <num>
+ 1:     0    -0.149  -0.1284                  -0.15              -0.06398
+ 2:     1    -0.220  -0.1951                  -0.11              -0.00774
+ 3:     2    -0.213  -0.1829                  -0.17              -0.05131
+ 4:     3    -0.036  -0.0011                  -0.25              -0.11912
+ 5:     4    -0.122  -0.0825                  -0.20              -0.04873
+ 6:     5    -0.177  -0.1330                  -0.28              -0.11706
+ 7:     6    -0.214  -0.1643                  -0.26              -0.08059
+ 8:     7    -0.260  -0.2061                  -0.21              -0.01844
+ 9:     8    -0.231  -0.1718                  -0.19               0.02017
+10:     9    -0.244  -0.1809                  -0.18               0.04816
+11:    10    -0.280  -0.2112                  -0.21               0.03575
+12:    11    -0.297  -0.2236                  -0.26               0.00033
+13:    12    -0.313  -0.0434                  -0.18               0.55963
+    manufacturing_FALSE manufacturing_TRUE
+                  <num>              <num>
+ 1:              -0.059             0.0500
+ 2:              -0.056             0.0693
+ 3:              -0.104             0.0371
+ 4:              -0.153             0.0042
+ 5:              -0.136             0.0375
+ 6:              -0.092             0.0979
+ 7:              -0.116             0.0907
+ 8:              -0.106             0.1172
+ 9:              -0.150             0.0894
+10:              -0.157             0.0986
+11:              -0.209             0.0623
+12:              -0.176             0.1118
+13:              -0.102             0.4901

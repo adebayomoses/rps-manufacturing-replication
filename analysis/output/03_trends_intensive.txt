@@ -1,0 +1,86 @@
+== Table B9: adoption with county-specific linear trends ==
+                    manufacturing    energy_inten..    other_manufa..
+Dependent Var.:                ly                ly                ly
+                                                                     
+rps_adoption        0.001 (0.031)    -0.007 (0.040)    -0.006 (0.033)
+Fixed-Effects:      -------------    --------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+Varying Slopes:     -------------    --------------    --------------
+year (geoid)                  Yes               Yes               Yes
+_______________     _____________    ______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               86,290            86,290            86,290
+
+                              331
+Dependent Var.:                ly
+                                 
+rps_adoption       -0.033 (0.048)
+Fixed-Effects:     --------------
+geoid                         Yes
+pair_id-year                  Yes
+Varying Slopes:    --------------
+year (geoid)                  Yes
+_______________    ______________
+S.E.: Clustered by: state & bord.
+Observations               86,290
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+== Table B10: nominal target per 10 pp, 2010-2022 only ==
+                    manufacturing     energy_inte..   other_manufac..
+Dependent Var.:                ly                ly                ly
+                                                                     
+nominal10          -0.024 (0.016)     0.007 (0.024)   -0.0009 (0.024)
+Fixed-Effects:     --------------     -------------   ---------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+_______________    ______________     _____________   _______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               30,044            30,044            30,044
+
+                              331
+Dependent Var.:                ly
+                                 
+nominal10           0.013 (0.065)
+Fixed-Effects:      -------------
+geoid                         Yes
+pair_id-year                  Yes
+_______________     _____________
+S.E.: Clustered by: state & bord.
+Observations               30,044
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+== Table B11: nominal target, 2010-2022, with county trends ==
+                    manufacturing   energy_intens..    other_manufa..
+Dependent Var.:                ly                ly                ly
+                                                                     
+nominal10           0.008 (0.017)   -0.049. (0.029)    0.042. (0.022)
+Fixed-Effects:      -------------   ---------------    --------------
+geoid                         Yes               Yes               Yes
+pair_id-year                  Yes               Yes               Yes
+Varying Slopes:     -------------   ---------------    --------------
+year (geoid)                  Yes               Yes               Yes
+_______________     _____________   _______________    ______________
+S.E.: Clustered by: state & bord. by: state & bord. by: state & bord.
+Observations               30,044            30,044            30,044
+
+                              331
+Dependent Var.:                ly
+                                 
+nominal10           0.014 (0.036)
+Fixed-Effects:      -------------
+geoid                         Yes
+pair_id-year                  Yes
+Varying Slopes:     -------------
+year (geoid)                  Yes
+_______________     _____________
+S.E.: Clustered by: state & bord.
+Observations               30,044
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+SD of 10-pp nominal target change 2010-2022 across states:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+-1.0000  0.0000  0.7650  0.9472  1.5000  5.9000       3 

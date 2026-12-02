@@ -1,0 +1,103 @@
+
+== l_mfg ==
+Adopters: 31  usable bootstrap draws: 499 
+   outcome        restriction      M      lb       ub lb_pct  ub_pct adopters
+    <char>             <char>  <num>   <num>    <num>  <num>   <num>    <int>
+1:   l_mfg    parallel trends     NA -0.1104  0.00106 -10.45   0.106       31
+2:   l_mfg         smoothness 0.0000 -0.0521  0.03355  -5.08   3.412       31
+3:   l_mfg         smoothness 0.0025 -0.1693  0.10947 -15.58  11.568       31
+4:   l_mfg         smoothness 0.0050 -0.2578  0.20917 -22.73  23.265       31
+5:   l_mfg         smoothness 0.0100 -0.4283  0.39206 -34.84  48.003       31
+6:   l_mfg         smoothness 0.0200 -0.7783  0.74206 -54.08 110.026       31
+7:   l_mfg relative magnitude 0.0000 -0.1057 -0.00286 -10.03  -0.285       31
+8:   l_mfg relative magnitude 0.5000 -0.1571  0.03143 -14.54   3.192       31
+9:   l_mfg relative magnitude 1.0000 -0.2257  0.09428 -20.20   9.886       31
+
+== l_ei ==
+Adopters: 31  usable bootstrap draws: 499 
+   outcome        restriction      M      lb     ub lb_pct ub_pct adopters
+    <char>             <char>  <num>   <num>  <num>  <num>  <num>    <int>
+1:    l_ei    parallel trends     NA -0.1249 0.0249 -11.74   2.52       31
+2:    l_ei         smoothness 0.0000 -0.0558 0.0458  -5.43   4.69       31
+3:    l_ei         smoothness 0.0025 -0.1736 0.1700 -15.94  18.53       31
+4:    l_ei         smoothness 0.0050 -0.2589 0.2924 -22.81  33.97       31
+5:    l_ei         smoothness 0.0100 -0.4370 0.4776 -35.40  61.23       31
+6:    l_ei         smoothness 0.0200 -0.7906 0.8261 -54.64 128.43       31
+7:    l_ei relative magnitude 0.0000 -0.1191 0.0192 -11.23   1.94       31
+8:    l_ei relative magnitude 0.5000 -0.1960 0.0807 -17.80   8.40       31
+9:    l_ei relative magnitude 1.0000 -0.2959 0.1806 -25.61  19.79       31
+
+== l_oth ==
+Adopters: 31  usable bootstrap draws: 499 
+   outcome        restriction      M      lb      ub lb_pct  ub_pct adopters
+    <char>             <char>  <num>   <num>   <num>  <num>   <num>    <int>
+1:   l_oth    parallel trends     NA -0.1089 0.00391 -10.32   0.392       31
+2:   l_oth         smoothness 0.0000 -0.0599 0.03621  -5.81   3.687       31
+3:   l_oth         smoothness 0.0025 -0.1806 0.11147 -16.52  11.791       31
+4:   l_oth         smoothness 0.0050 -0.2647 0.21321 -23.26  23.764       31
+5:   l_oth         smoothness 0.0100 -0.4345 0.39466 -35.24  48.388       31
+6:   l_oth         smoothness 0.0200 -0.7845 0.74466 -54.37 110.572       31
+7:   l_oth relative magnitude 0.0000 -0.1070 0.00289 -10.15   0.290       31
+8:   l_oth relative magnitude 0.5000 -0.1590 0.04337 -14.70   4.433       31
+9:   l_oth relative magnitude 1.0000 -0.2342 0.11277 -20.88  11.938       31
+
+== l_gdp_mfg ==
+Adopters: 25  usable bootstrap draws: 499 
+     outcome        restriction      M     lb     ub lb_pct ub_pct adopters
+      <char>             <char>  <num>  <num>  <num>  <num>  <num>    <int>
+1: l_gdp_mfg    parallel trends     NA -0.129 0.0552  -12.1   5.67       25
+2: l_gdp_mfg         smoothness 0.0000 -0.106 0.0466  -10.1   4.77       25
+3: l_gdp_mfg         smoothness 0.0025 -0.244 0.1406  -21.7  15.09       25
+4: l_gdp_mfg         smoothness 0.0050 -0.339 0.2692  -28.8  30.90       25
+5: l_gdp_mfg         smoothness 0.0100 -0.544 0.4865  -41.9  62.66       25
+6: l_gdp_mfg         smoothness 0.0200 -0.962 0.8892  -61.8 143.31       25
+7: l_gdp_mfg relative magnitude 0.0000 -0.127 0.0519  -12.0   5.33       25
+8: l_gdp_mfg relative magnitude 0.5000 -0.269 0.1934  -23.6  21.34       25
+9: l_gdp_mfg relative magnitude 1.0000 -0.458 0.3822  -36.7  46.54       25
+
+== l_gdp_ei ==
+Adopters: 25  usable bootstrap draws: 499 
+    outcome        restriction      M     lb       ub lb_pct  ub_pct adopters
+     <char>             <char>  <num>  <num>    <num>  <num>   <num>    <int>
+1: l_gdp_ei    parallel trends     NA -0.258  0.00404  -22.8   0.405       25
+2: l_gdp_ei         smoothness 0.0000 -0.193  0.08068  -17.5   8.402       25
+3: l_gdp_ei         smoothness 0.0025 -0.348  0.17076  -29.4  18.621       25
+4: l_gdp_ei         smoothness 0.0050 -0.520  0.24776  -40.6  28.115       25
+5: l_gdp_ei         smoothness 0.0100 -0.751  0.46714  -52.8  59.543       25
+6: l_gdp_ei         smoothness 0.0200 -1.173  0.87236  -69.1 139.255       25
+7: l_gdp_ei relative magnitude 0.0000 -0.249 -0.00673  -22.0  -0.670       25
+8: l_gdp_ei relative magnitude 0.5000 -0.478  0.20850  -38.0  23.183       25
+9: l_gdp_ei relative magnitude 1.0000 -0.773  0.50443  -53.9  65.604       25
+
+== l_pind ==
+Adopters: 32  usable bootstrap draws: 499 
+   outcome        restriction      M       lb     ub  lb_pct ub_pct adopters
+    <char>             <char>  <num>    <num>  <num>   <num>  <num>    <int>
+1:  l_pind    parallel trends     NA -0.03371 0.0832  -3.315   8.68       32
+2:  l_pind         smoothness 0.0000 -0.00811 0.1138  -0.808  12.05       32
+3:  l_pind         smoothness 0.0025 -0.15157 0.2126 -14.064  23.69       32
+4:  l_pind         smoothness 0.0050 -0.26946 0.3336 -23.620  39.60       32
+5:  l_pind         smoothness 0.0100 -0.50260 0.5123 -39.505  66.92       32
+6:  l_pind         smoothness 0.0200 -0.94626 0.8146 -61.181 125.82       32
+7:  l_pind relative magnitude 0.0000 -0.03298 0.0810  -3.245   8.43       32
+8:  l_pind relative magnitude 0.5000 -0.18291 0.2189 -16.716  24.47       32
+9:  l_pind relative magnitude 1.0000 -0.36883 0.4048 -30.845  49.90       32
+
+== Smoothness M = 0: largest loss consistent with the data ==
+     outcome lb_pct ub_pct max_loss
+      <char>  <num>  <num>    <num>
+1:     l_mfg  -5.08   3.41   428905
+2:      l_ei  -5.43   4.69    78726
+3: l_gdp_mfg -10.10   4.77   178953
+Units: jobs for employment, $ million (2017) for real GDP.
+
+Manufacturing employment, smoothness bounds by M (percent):
+        M lb_pct ub_pct
+    <num>  <num>  <num>
+1: 0.0000  -5.08   3.41
+2: 0.0025 -15.58  11.57
+3: 0.0050 -22.73  23.26
+4: 0.0100 -34.84  48.00
+5: 0.0200 -54.08 110.03
+
+Saved output/fig_imputation_honest.png
