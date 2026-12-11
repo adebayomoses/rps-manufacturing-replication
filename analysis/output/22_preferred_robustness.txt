@@ -1,0 +1,59 @@
+== A. Backtest: trends fitted on 1990-1996, projected to the years before true adoption (adopters of 2004 or later) ==
+Backtest, mean error, no trends            l_mfg       -0.062 (0.036)  adopters = 23
+Backtest, mean error, trends               l_mfg        0.103 (0.026)  adopters = 23
+Mean error by horizon (years since 1997):
+Key: <rel>
+      rel    att
+    <int>  <num>
+ 1:     0 0.0457
+ 2:     1 0.0698
+ 3:     2 0.0809
+ 4:     3 0.0955
+ 5:     4 0.1291
+ 6:     5 0.1387
+ 7:     6 0.1477
+ 8:     7 0.0936
+ 9:     8 0.0944
+10:     9 0.0819
+11:    10 0.1209
+12:    11 0.2178
+13:    12 0.1956
+
+== B. Placebo: fake adoption dates for never-adopting states ==
+500 placebo draws (18 never-adopting states, half given fake dates):
+  mean = 0.002, SD = 0.042, 2.5%-97.5% = [-0.074, 0.080]
+  share of draws with |estimate| > 1.96 x 0.042: 0.040
+
+== C-E. Preferred estimator, ATT(0-12), bootstrap SE (499) ==
+Baseline                                   l_mfg        0.031 (0.025)  adopters = 31
+Baseline                                   l_ei        -0.001 (0.032)  adopters = 31
+Baseline                                   l_gdp_mfg   -0.021 (0.068)  adopters = 25
+Weighted by pre-adoption employment        l_mfg        0.026 (0.022)  adopters = 31
+Weighted by pre-adoption employment        l_ei         0.020 (0.034)  adopters = 31
+Drop DC                                    l_mfg        0.031 (0.024)  adopters = 31
+Drop Kansas and West Virginia              l_mfg        0.040 (0.024)  adopters = 29
+Drop all repealing states (KS, WV, MT, TX) l_mfg        0.043 (0.027)  adopters = 27
+Employment 1990-2016 only                  l_mfg        0.038 (0.026)  adopters = 30
+Employment 1990-2016 only                  l_ei        -0.006 (0.032)  adopters = 30
+
+== F. Weighted by 1990 manufacturing employment (TWFE; state trends) ==
+                           twfe         trends        twfe_ei      trends_ei
+Dependent Var.:           l_mfg          l_mfg           l_ei           l_ei
+                                                                            
+rps_adoption    -0.045. (0.022) 0.015. (0.008) -0.007 (0.031) 0.042* (0.016)
+Fixed-Effects:  --------------- -------------- -------------- --------------
+state                       Yes            Yes            Yes            Yes
+year                        Yes            Yes            Yes            Yes
+Varying Slopes: --------------- -------------- -------------- --------------
+year (state)                 No            Yes             No            Yes
+_______________ _______________ ______________ ______________ ______________
+S.E.: Clustered       by: state      by: state      by: state      by: state
+Observations              1,616          1,616          1,616          1,616
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Pre-1997 divergence, weighted by 1990 employment:
+           Estimate Std. Error t value Pr(>|t|)
+adopter:t0  -0.0173    0.00531   -3.26  0.00208
+attr(,"vcov_type")
+[1] "Clustered (state)"

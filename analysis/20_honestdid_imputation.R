@@ -2,16 +2,17 @@
 # event study, so that the preferred estimator (script 17) and its
 # sensitivity analysis come from one design.
 #
-# Event study: imputation (Borusyak, Jaravel and Spiess 2024) WITHOUT unit
-# trends. The untreated model (state + year effects) is fitted on
-# never-adopters and on adopters before adoption. For every adopter
-# observation, tau = y - yhat. Event-time coefficients are the mean tau at
-# each event year k = -8..12, re-expressed relative to k = -1 (theta_k =
-# tau_k - tau_-1), so pre- and post-period coefficients share one reference
-# period, as HonestDiD requires. HonestDiD then handles the pre-trend:
-# smoothness M = 0 extrapolates it linearly (the same assumption as the
-# trend-adjusted imputation in script 17), M > 0 lets its slope change by up
-# to M per year. Covariance from a block bootstrap over states (499 draws).
+# Event study (revised): for each adopter, the change in the outcome from
+# the year before adoption to event year k, net of the year effects of
+# never-adopting states, averaged across adopters (k = -8..12). Year effects
+# are fitted on never-adopters only, so adopters' pre-adoption years do not
+# enter the counterfactual and the leads are not mechanically flattened, as
+# they would be if taken as residuals from a model fitted on those same
+# years (Borusyak, Jaravel and Spiess 2024). This is the event-study form of
+# imputation with never-adopting controls and a universal base period.
+# HonestDiD then handles the pre-trend: smoothness M = 0 extrapolates the
+# average pre-adoption trend linearly, M > 0 lets its slope change by up to
+# M per year. Covariance from a block bootstrap over states (999 draws).
 # Sample: same adopters as script 17's trend variant (at least five
 # untreated years in the outcome's data).
 # Target: simple average of the effects in event years 0..12.
@@ -48,18 +49,25 @@ event_coefs <- function(d, min_pre = 5L) {
   d[, treated := g > 0 & year >= g]
   npre <- d[g > 0 & !treated, .N, by = unit]
   d <- d[unit %in% c(d[g == 0, unique(unit)], npre[N >= min_pre, unit])]
-  m <- feols(y ~ 1 | unit + year, d[treated == FALSE], fixef.rm = "none")
-  f <- fixef(m)
+  # Year effects from never-adopters only, so adopters' own pre-adoption
+  # years do not enter the counterfactual and the leads are not
+  # mechanically flattened (Borusyak, Jaravel and Spiess 2024, Section 4.4).
+  m <- feols(y ~ 1 | unit + year, d[g == 0], fixef.rm = "none")
+  gy <- fixef(m)$year
   a <- d[g > 0 & rel %between% c(K_PRE, K_POST)]
-  a[, tau := y - f$unit[as.character(unit)] - f$year[as.character(year)]]
-  mk <- a[, .(tau = mean(tau, na.rm = TRUE)), keyby = rel]
-  v <- setNames(mk$tau, mk$rel)
-  out <- v[as.character(ks)] - v[["-1"]]
+  a[, r := y - gy[as.character(year)]]
+  # Each adopter's change relative to its own year -1 (the unit effect
+  # cancels); then average across adopters at each event year.
+  base <- a[rel == -1L, .(unit, r0 = r)]
+  a <- merge(a, base, by = "unit")
+  mk <- a[, .(theta = mean(r - r0, na.rm = TRUE)), keyby = rel]
+  v <- setNames(mk$theta, mk$rel)
+  out <- v[as.character(ks)]
   attr(out, "n_adopters") <- uniqueN(a$unit)
   out
 }
 
-boot_coefs <- function(d, reps = 499) {
+boot_coefs <- function(d, reps = 999) {
   d <- copy(d)[, unit := state]
   est <- event_coefs(d)
   states <- unique(d$state)
@@ -79,10 +87,11 @@ Mbarvec <- c(0, 0.5, 1)
 n_pre <- sum(ks < 0); n_post <- sum(ks >= 0)
 l_vec <- rep(1 / n_post, n_post)
 
-res <- list(); evt <- list()
+res <- list(); evt <- list(); saved <- list()
 for (o in names(outcomes)) {
   cat("\n==", o, "==\n")
   b <- boot_coefs(outcomes[[o]])
+  saved[[o]] <- b
   cat("Adopters:", b$n_adopters, " usable bootstrap draws:", b$n_ok, "\n")
   evt[[o]] <- data.table(outcome = o, rel = c(ks, -1L),
                          att = c(b$beta, 0), se = c(sqrt(diag(b$sigma)), 0))
@@ -111,6 +120,7 @@ for (o in names(outcomes)) {
 res <- rbindlist(res); evt <- rbindlist(evt)
 fwrite(res, "output/honestdid_imputation.csv")
 fwrite(evt, "output/imputation_event_ref1.csv")
+saveRDS(list(ks = ks, coefs = saved), "output/20_event_coefs.rds")  # for script 23
 
 # Largest loss in jobs / $m under smoothness M = 0 (bases as in script 13).
 base <- c(l_mfg = 8443204, l_ei = 1450532, l_gdp_mfg = 1772542)

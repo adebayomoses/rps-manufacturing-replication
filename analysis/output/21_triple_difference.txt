@@ -1,0 +1,135 @@
+== Purchased electricity as % of shipments and of value added, 2016 ==
+    industry                                                         name
+      <char>                                                       <char>
+ 1:      331                                  Primary metal manufacturing
+ 2:      313                                                Textile mills
+ 3:      327                    Nonmetallic mineral product manufacturing
+ 4:      322                                          Paper manufacturing
+ 5:      326                   Plastics and rubber products manufacturing
+ 6:      321                                   Wood product manufacturing
+ 7:      323                      Printing and related support activities
+ 8:      325                                       Chemical manufacturing
+ 9:      334                Computer and electronic product manufacturing
+10:      332                       Fabricated metal product manufacturing
+11:      314                                        Textile product mills
+12:      311                                           Food manufacturing
+13:      324                    Petroleum and coal products manufacturing
+14:      337                  Furniture and related product manufacturing
+15:      335 Electrical equipment, appliance, and component manufacturing
+16:      315                                        Apparel manufacturing
+17:      316                     Leather and allied product manufacturing
+18:      333                                      Machinery manufacturing
+19:      312                   Beverage and tobacco product manufacturing
+20:      339                                  Miscellaneous manufacturing
+21:      336                       Transportation equipment manufacturing
+    industry                                                         name
+    e_ship  e_va
+     <num> <num>
+ 1:  2.590 6.701
+ 2:  2.352 5.819
+ 3:  2.067 3.567
+ 4:  1.928 4.146
+ 5:  1.649 3.286
+ 6:  1.562 3.602
+ 7:  1.237 2.080
+ 8:  1.177 2.126
+ 9:  1.055 1.816
+10:  1.029 1.887
+11:  0.933 2.065
+12:  0.722 1.885
+13:  0.636 3.185
+14:  0.635 1.154
+15:  0.632 1.277
+16:  0.628 1.162
+17:  0.603 1.490
+18:  0.559 1.135
+19:  0.530 0.856
+20:  0.530 0.840
+21:  0.439 1.261
+    e_ship  e_va
+
+Cells: 1050 state-industries; 34054 state-industry-years with positive employment; 21 industries; 50 states
+
+== Triple difference: effect of adoption per percentage point of electricity cost share ==
+                      Adopti.. Absorb.. + stat.. Weight.. Share .. Emp..2016
+Dependent Var.:              y        y        y        y        y         y
+                                                                            
+rps_adoption x e_ship -0.0666           -0.0100  -0.0160            -0.0601 
+                      (0.0352)          (0.0230) (0.0170)           (0.0325)
+post x e_ship                  -0.0816*                                     
+                               (0.0366)                                     
+rps_adoption x e_va                                       -0.0362*          
+                                                          (0.0149)          
+Fixed-Effects:        -------- -------- -------- -------- --------  --------
+state-year                 Yes      Yes      Yes      Yes      Yes       Yes
+industry-year              Yes      Yes      Yes      Yes      Yes       Yes
+si                         Yes      Yes      Yes      Yes      Yes       Yes
+Varying Slopes:       -------- -------- -------- -------- --------  --------
+year (si)                   No       No      Yes       No       No        No
+_____________________ ________ ________ ________ ________ ________  ________
+Family                     OLS      OLS      OLS      OLS      OLS       OLS
+S.E.: Clustered       by: st.. by: st.. by: st.. by: st.. by: st..  by: st..
+Observations            34,054   34,054   34,054   33,758   34,054    27,851
+
+                       Poisson
+Dependent Var.:            emp
+                              
+rps_adoption x e_ship  0.0267 
+                      (0.0166)
+post x e_ship                 
+                              
+rps_adoption x e_va           
+                              
+Fixed-Effects:        --------
+state-year                 Yes
+industry-year              Yes
+si                         Yes
+Varying Slopes:       --------
+year (si)                   No
+_____________________ ________
+Family                 Poisson
+S.E.: Clustered       by: st..
+Observations            34,278
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+10th / 90th percentile electricity share: 0.53% / 2.07%
+Implied 90-10 differential: -9.74% (95% CI -18.81% to 0.35%)
+Per pp of value added: -0.0362 (SE 0.0149)
+
+== Event study of the intensity gradient (endpoints binned) ==
+      rel        b     se
+    <int>    <num>  <num>
+ 1:    -8  0.06315 0.0466
+ 2:    -7  0.03773 0.0310
+ 3:    -6  0.01584 0.0309
+ 4:    -5  0.04360 0.0305
+ 5:    -4  0.04812 0.0245
+ 6:    -3  0.03463 0.0202
+ 7:    -2 -0.01206 0.0124
+ 8:    -1  0.00000 0.0000
+ 9:     0  0.01183 0.0161
+10:     1  0.00117 0.0211
+11:     2 -0.00671 0.0218
+12:     3 -0.05051 0.0235
+13:     4 -0.03380 0.0231
+14:     5 -0.05334 0.0260
+15:     6 -0.07752 0.0309
+16:     7 -0.09625 0.0321
+17:     8 -0.07150 0.0328
+18:     9 -0.07947 0.0333
+19:    10 -0.08430 0.0360
+20:    11 -0.07318 0.0389
+21:    12 -0.08353 0.0531
+      rel        b     se
+Joint test of leads -8..-2: F = 1.63, p = 0.150
+
+== HonestDiD, intensity gradient, mean effect over years 0-12 (log points per pp) ==
+       restriction      M      lb       ub
+            <char>  <num>   <num>    <num>
+1: parallel trends     NA -0.0994 -0.00783
+2:      smoothness 0.0000 -0.0973  0.05953
+3:      smoothness 0.0025 -0.2092  0.17662
+4:      smoothness 0.0050 -0.2999  0.29507
+
+Saved output/fig_triple_difference.png

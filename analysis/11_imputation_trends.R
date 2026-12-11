@@ -68,7 +68,7 @@ boot <- function(d, trend, reps) {
   list(est = est, se = sd(bs, na.rm = TRUE))
 }
 
-reps <- c(clean = 199L, all = 99L)
+reps <- c(clean = 999L, all = 999L)
 out <- list()
 evt <- list()
 for (s in names(samples)) {

@@ -25,7 +25,20 @@ scripts <- c(
   "17_state_imputation.R",   # preferred estimator (state imputation)
   "18_data_diagnostics.R",
   "19_imputation_figure.R",  # Figure 4
-  "20_honestdid_imputation.R" # Table 3 state rows, Figure 3
+  "20_honestdid_imputation.R", # Table 3 state rows, Figure 3
+  "21_triple_difference.R",    # Figure 5, Table A3
+  "22_preferred_robustness.R", # Table A2 (placebo, weights, samples)
+  "23_honestdid_calibration.R",# breakdown values; Table 4 rows 11-12
+  "24_holdout_backtest.R",     # Table A2 (hold-out test)
+  "25_regional_checks.R",      # Table A2 (division-year, South, Texas, timing, leave-one-out)
+  "26_preferred_recession_1997.R", # Table A4 rows 2-7, 1997+ design, Figure A1, division clustering
+  "27_factor_models.R",        # Table A4 factor models, Figure A2 (needs fect)
+  "28_bls_ces_check.R",        # BLS CES cross-check (downloads once from the BLS API)
+  "29_referee_round2.R",       # Figure A3, exact breakdowns, Table A4 factor and 1997+ rows (needs 20, 27)
+  "29b_factor_placebo.R",      # Table A4 out-of-sample factor placebo (needs 27)
+  "30_referee_round3.R",        # Table A2 bias-corrected rows, wave differences, pre-trend curvature (needs 20)
+  "31_onesided_bounds.R",      # Section 6.2 one-sided smoothness bounds (needs 20)
+  "32_quadratic_projection.R"  # Section 6.2 footnote, quadratic projection (needs 20)
 )
 dir.create("output", showWarnings = FALSE)
 rscript <- file.path(R.home("bin"), "Rscript")

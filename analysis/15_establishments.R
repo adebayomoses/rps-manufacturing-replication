@@ -46,7 +46,7 @@ impute <- function(d, y, trend) {
   list(att = mean(tau[ok]), by_rel = tapply(tau[ok], pmin(t$rel[ok], 10L),
                                             mean))
 }
-boot <- function(d, y, trend, reps = 199) {
+boot <- function(d, y, trend, reps = 999) {
   borders <- unique(d$border)
   est <- impute(d[, draw := 0L], y, trend)
   bs <- replicate(reps, {
@@ -78,7 +78,7 @@ cat("\n== 3. Ending in 2016 (clean pairs adopting 2003-2012) ==\n")
 cl16 <- cl[year <= 2016 & ev <= 2012]
 for (i in c("manufacturing", "other_manufacturing")) {
   for (trend in c(FALSE, TRUE)) {
-    r <- boot(cl16[industry == i], "lest", trend, reps = 99)
+    r <- boot(cl16[industry == i], "lest", trend, reps = 999)
     cat(sprintf("%-20s trends=%-5s ATT = %7.3f (boot SE %.3f)\n", i, trend,
                 r$est$att, r$se))
   }

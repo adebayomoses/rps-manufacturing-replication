@@ -1,0 +1,6 @@
+l_mfg      linear    effect 0.0106 (SE 0.0276) = +1.1% [-4.2%, +6.7%]
+l_mfg      quadratic effect -0.1043 (SE 0.0734) = -9.9% [-22.0%, +4.0%]; fitted decline reverses at event year 0.3
+l_ei       linear    effect 0.0403 (SE 0.0402) = +4.1% [-3.8%, +12.7%]
+l_ei       quadratic effect -0.0328 (SE 0.1223) = -3.2% [-23.8%, +23.0%]; fitted decline reverses at event year 6.1
+l_gdp_mfg  linear    effect 0.0627 (SE 0.0564) = +6.5% [-4.7%, +18.9%]
+l_gdp_mfg  quadratic effect -0.1504 (SE 0.2054) = -14.0% [-42.5%, +28.7%]; fitted decline reverses at event year -0.4

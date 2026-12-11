@@ -1,0 +1,21 @@
+l_mfg      ife  factors = 1    ATT(0-12) =   0.022 (0.027)  all post =   0.021  pre-trend F test p = 0.343  [101 s]
+l_mfg      mc   lambda = 0.000675 ATT(0-12) =  -0.091 (0.036)  all post =  -0.109  pre-trend F test p = 0.119  [9 s]
+l_ei       ife  factors = 1    ATT(0-12) =  -0.006 (0.037)  all post =  -0.032  pre-trend F test p = 0.982  [129 s]
+l_ei       mc   lambda = 0.000973 ATT(0-12) =  -0.090 (0.045)  all post =  -0.120  pre-trend F test p = 0.507  [9 s]
+l_gdp_mfg  ife  factors = 1    ATT(0-12) =  -0.026 (0.059)  all post =  -0.048  pre-trend F test p = 0.454  [97 s]
+l_gdp_mfg  mc   lambda = 0.00237 ATT(0-12) =  -0.051 (0.061)  all post =  -0.069  pre-trend F test p = 0.404  [4 s]
+l_pind     ife  factors = 2    ATT(0-12) =  -0.036 (0.113)  all post =  -0.016  pre-trend F test p = 0.702  [423 s]
+l_pind     mc   lambda = 0.000471 ATT(0-12) =   0.030 (0.029)  all post =   0.013  pre-trend F test p = 0.481  [8 s]
+
+Percent effects (exp(b) - 1) and 95% CI:
+     outcome method            tuning   pct    lo    hi pretrend_p
+      <char> <char>            <char> <num> <num> <num>      <num>
+1:     l_mfg    ife       factors = 1   2.3  -3.1   7.9  0.3426166
+2:     l_mfg     mc lambda = 0.000675  -8.7 -14.8  -2.1  0.1189979
+3:      l_ei    ife       factors = 1  -0.6  -7.6   7.0  0.9819684
+4:      l_ei     mc lambda = 0.000973  -8.6 -16.4  -0.1  0.5073845
+5: l_gdp_mfg    ife       factors = 1  -2.6 -13.2   9.3  0.4540201
+6: l_gdp_mfg     mc  lambda = 0.00237  -4.9 -15.7   7.2  0.4035319
+7:    l_pind    ife       factors = 2  -3.5 -22.7  20.3  0.7020195
+8:    l_pind     mc lambda = 0.000471   3.0  -2.6   9.0  0.4813956
+Saved output/fig_factor_models.png

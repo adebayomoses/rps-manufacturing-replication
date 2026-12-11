@@ -1,0 +1,46 @@
+
+l_mfg, hold out last 5 pre-adoption years: mean error 0.020 (SE 0.022), adopters = 24
+Key: <h>
+       h    err
+   <int>  <num>
+1:     0 0.0132
+2:     1 0.0150
+3:     2 0.0180
+4:     3 0.0240
+5:     4 0.0285
+
+l_mfg, hold out last 8 pre-adoption years: mean error 0.037 (SE 0.025), adopters = 23
+Key: <h>
+       h    err
+   <int>  <num>
+1:     0 0.0180
+2:     1 0.0230
+3:     2 0.0279
+4:     3 0.0357
+5:     4 0.0376
+6:     5 0.0430
+7:     6 0.0519
+8:     7 0.0577
+
+l_ei, hold out last 5 pre-adoption years: mean error -0.019 (SE 0.031), adopters = 24
+Key: <h>
+       h      err
+   <int>    <num>
+1:     0 -0.01369
+2:     1 -0.01060
+3:     2 -0.00506
+4:     3 -0.02815
+5:     4 -0.03679
+
+l_ei, hold out last 8 pre-adoption years: mean error -0.015 (SE 0.038), adopters = 23
+Key: <h>
+       h      err
+   <int>    <num>
+1:     0  0.00214
+2:     1  0.00156
+3:     2 -0.00671
+4:     3 -0.01535
+5:     4 -0.01426
+6:     5 -0.00915
+7:     6 -0.03403
+8:     7 -0.04118

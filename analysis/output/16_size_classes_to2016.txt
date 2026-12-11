@@ -11,14 +11,14 @@ Missing size classes in 1998-2016 sample: 0
 Clean pairs: 345 
 
 == Clean-pair imputation by establishment size ==
-l_est    trends=FALSE ATT =  -0.059 (boot SE 0.017)
-l_est    trends=TRUE  ATT =  -0.044 (boot SE 0.041)
-l_small  trends=FALSE ATT =  -0.078 (boot SE 0.023)
-l_small  trends=TRUE  ATT =  -0.012 (boot SE 0.048)
-l_mid    trends=FALSE ATT =  -0.025 (boot SE 0.028)
-l_mid    trends=TRUE  ATT =  -0.079 (boot SE 0.057)
+l_est    trends=FALSE ATT =  -0.059 (boot SE 0.018)
+l_est    trends=TRUE  ATT =  -0.044 (boot SE 0.042)
+l_small  trends=FALSE ATT =  -0.078 (boot SE 0.022)
+l_small  trends=TRUE  ATT =  -0.012 (boot SE 0.050)
+l_mid    trends=FALSE ATT =  -0.025 (boot SE 0.029)
+l_mid    trends=TRUE  ATT =  -0.079 (boot SE 0.060)
 l_large  trends=FALSE ATT =  -0.042 (boot SE 0.027)
-l_large  trends=TRUE  ATT =   0.027 (boot SE 0.044)
+l_large  trends=TRUE  ATT =   0.027 (boot SE 0.042)
 
 == Clean-pair event study leads (pair x year FE) ==
 l_small  DiD -0.078 (0.024); leads joint p = 0.218

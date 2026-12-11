@@ -90,7 +90,7 @@ impute <- function(d, y, trend) {
   if (trend) yh <- yh + fe[["unit[[year]]"]][t$unit] * t$year
   mean(t[[y]] - yh, na.rm = TRUE)
 }
-boot <- function(d, y, trend, reps = 199) {
+boot <- function(d, y, trend, reps = 999) {
   borders <- unique(d$border)
   est <- impute(d[, draw := 0L], y, trend)
   bs <- replicate(reps, {

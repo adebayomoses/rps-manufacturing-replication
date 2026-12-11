@@ -4,29 +4,29 @@ Shift-share series built from 21 three-digit industries, 1990 shares.
 ATT = mean over all post-adoption years; ATT(0-12) = event years 0-12. Block bootstrap over states, 499 draws.
 
 l_mfg      no_trends      ATT =  -0.122 (0.055)  ATT(0-12) =  -0.101 (0.043)  adopters = 32
-l_mfg      trends_allpre  ATT =   0.056 (0.054)  ATT(0-12) =   0.031 (0.042)  adopters = 31
-l_mfg      trends_last8   ATT =   0.046 (0.057)  ATT(0-12) =   0.029 (0.044)  adopters = 31
-l_mfg      trends_bartik  ATT =   0.086 (0.052)  ATT(0-12) =   0.055 (0.041)  adopters = 31
+l_mfg      trends_allpre  ATT =   0.056 (0.043)  ATT(0-12) =   0.031 (0.026)  adopters = 31
+l_mfg      trends_last8   ATT =   0.046 (0.045)  ATT(0-12) =   0.029 (0.028)  adopters = 31
+l_mfg      trends_bartik  ATT =   0.086 (0.039)  ATT(0-12) =   0.055 (0.024)  adopters = 31
 l_ei       no_trends      ATT =  -0.128 (0.068)  ATT(0-12) =  -0.101 (0.054)  adopters = 32
-l_ei       trends_allpre  ATT =  -0.021 (0.069)  ATT(0-12) =  -0.001 (0.056)  adopters = 31
-l_ei       trends_last8   ATT =  -0.004 (0.067)  ATT(0-12) =   0.023 (0.055)  adopters = 31
-l_ei       trends_bartik  ATT =  -0.009 (0.072)  ATT(0-12) =   0.004 (0.057)  adopters = 31
+l_ei       trends_allpre  ATT =  -0.021 (0.048)  ATT(0-12) =  -0.001 (0.032)  adopters = 31
+l_ei       trends_last8   ATT =  -0.004 (0.052)  ATT(0-12) =   0.023 (0.034)  adopters = 31
+l_ei       trends_bartik  ATT =  -0.009 (0.051)  ATT(0-12) =   0.004 (0.035)  adopters = 31
 l_oth      no_trends      ATT =  -0.114 (0.054)  ATT(0-12) =  -0.095 (0.042)  adopters = 32
-l_oth      trends_allpre  ATT =   0.064 (0.054)  ATT(0-12) =   0.032 (0.042)  adopters = 31
-l_oth      trends_last8   ATT =   0.049 (0.053)  ATT(0-12) =   0.025 (0.040)  adopters = 31
-l_oth      trends_bartik  ATT =   0.089 (0.056)  ATT(0-12) =   0.052 (0.044)  adopters = 31
+l_oth      trends_allpre  ATT =   0.064 (0.043)  ATT(0-12) =   0.032 (0.028)  adopters = 31
+l_oth      trends_last8   ATT =   0.049 (0.046)  ATT(0-12) =   0.025 (0.028)  adopters = 31
+l_oth      trends_bartik  ATT =   0.089 (0.042)  ATT(0-12) =   0.052 (0.025)  adopters = 31
 l_gdp_mfg  no_trends      ATT =  -0.075 (0.065)  ATT(0-12) =  -0.047 (0.052)  adopters = 29
-l_gdp_mfg  trends_allpre  ATT =  -0.059 (0.066)  ATT(0-12) =  -0.021 (0.052)  adopters = 25
-l_gdp_mfg  trends_last8   ATT =  -0.063 (0.062)  ATT(0-12) =  -0.021 (0.050)  adopters = 25
-l_gdp_mfg  trends_bartik  ATT =  -0.017 (0.059)  ATT(0-12) =   0.012 (0.050)  adopters = 24
+l_gdp_mfg  trends_allpre  ATT =  -0.059 (0.094)  ATT(0-12) =  -0.021 (0.063)  adopters = 25
+l_gdp_mfg  trends_last8   ATT =  -0.063 (0.104)  ATT(0-12) =  -0.021 (0.071)  adopters = 25
+l_gdp_mfg  trends_bartik  ATT =  -0.017 (0.081)  ATT(0-12) =   0.012 (0.063)  adopters = 24
 l_gdp_ei   no_trends      ATT =  -0.162 (0.083)  ATT(0-12) =  -0.121 (0.069)  adopters = 29
-l_gdp_ei   trends_allpre  ATT =  -0.149 (0.084)  ATT(0-12) =  -0.098 (0.067)  adopters = 25
-l_gdp_ei   trends_last8   ATT =  -0.137 (0.082)  ATT(0-12) =  -0.087 (0.069)  adopters = 25
-l_gdp_ei   trends_bartik  ATT =  -0.138 (0.073)  ATT(0-12) =  -0.091 (0.067)  adopters = 24
+l_gdp_ei   trends_allpre  ATT =  -0.149 (0.148)  ATT(0-12) =  -0.098 (0.107)  adopters = 25
+l_gdp_ei   trends_last8   ATT =  -0.137 (0.156)  ATT(0-12) =  -0.087 (0.111)  adopters = 25
+l_gdp_ei   trends_bartik  ATT =  -0.138 (0.134)  ATT(0-12) =  -0.091 (0.109)  adopters = 24
 l_pind     no_trends      ATT =   0.014 (0.036)  ATT(0-12) =   0.031 (0.030)  adopters = 32
-l_pind     trends_allpre  ATT =  -0.055 (0.037)  ATT(0-12) =  -0.005 (0.033)  adopters = 32
-l_pind     trends_last8   ATT =  -0.045 (0.035)  ATT(0-12) =   0.021 (0.030)  adopters = 32
-l_pind     trends_bartik  ATT =  -0.073 (0.034)  ATT(0-12) =  -0.022 (0.031)  adopters = 31
+l_pind     trends_allpre  ATT =  -0.055 (0.061)  ATT(0-12) =  -0.005 (0.047)  adopters = 32
+l_pind     trends_last8   ATT =  -0.045 (0.068)  ATT(0-12) =   0.021 (0.052)  adopters = 32
+l_pind     trends_bartik  ATT =  -0.073 (0.063)  ATT(0-12) =  -0.022 (0.053)  adopters = 31
 
 == B. Trend-break test at adoption (event years -8 to 12) ==
      outcome pre_slope pre_slope_se level_shift level_shift_se slope_change

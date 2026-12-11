@@ -1,0 +1,88 @@
+
+== l_mfg ==
+Pre-period second differences: max 0.0060, mean 0.0034
+Bounds at M = mean (0.0034): [-17.6%, 18.1%]
+Bounds at M = max  (0.0060): [-25.3%, 30.1%]
+Breakdown: rules out a 10% loss up to M = 0.001; rules out the TWFE estimate (-0.096) up to M = 0.001
+         M lb_pct ub_pct
+     <num>  <num>  <num>
+1: 0.00000  -3.17   6.48
+2: 0.00025  -4.24   6.57
+3: 0.00050  -5.70   7.36
+4: 0.00100  -8.83   8.66
+5: 0.00200 -13.15  12.08
+
+== l_ei ==
+Pre-period second differences: max 0.0202, mean 0.0089
+Bounds at M = mean (0.0089): [-33.0%, 57.4%]
+Bounds at M = max  (0.0202): [-55.7%, 131.7%]
+Breakdown: rules out a 10% loss up to M = 0.00125; rules out the TWFE estimate (-0.096) up to M = 0.00125
+         M lb_pct ub_pct
+     <num>  <num>  <num>
+1: 0.00000  -2.59   11.9
+2: 0.00025  -3.13   12.5
+3: 0.00050  -4.63   13.5
+4: 0.00100  -7.57   16.1
+5: 0.00200 -12.97   20.7
+
+== l_gdp_mfg ==
+Pre-period second differences: max 0.0427, mean 0.0241
+Bounds at M = mean (0.0241): [-66.7%, 202.4%]
+Bounds at M = max  (0.0427): [-84.0%, 471.9%]
+Breakdown: rules out a 10% loss up to M = 0.001; rules out the TWFE estimate (-0.096) up to M = 0.00075
+         M lb_pct ub_pct
+     <num>  <num>  <num>
+1: 0.00000  -5.25   17.3
+2: 0.00025  -5.54   17.7
+3: 0.00050  -6.35   18.7
+4: 0.00100  -9.81   19.9
+5: 0.00200 -14.88   25.1
+
+== l_pind ==
+Pre-period second differences: max 0.0502, mean 0.0210
+Bounds at M = mean (0.0210): [-61.1%, 157.4%]
+Bounds at M = max  (0.0502): [-87.0%, 585.9%]
+Breakdown: rules out a 10% loss up to M = 0.00175; rules out the TWFE estimate (-0.096) up to M = 0.0015
+         M lb_pct ub_pct
+     <num>  <num>  <num>
+1: 0.00000  -2.47   16.2
+2: 0.00025  -2.81   16.6
+3: 0.00050  -3.71   17.7
+4: 0.00100  -6.19   20.2
+5: 0.00200 -10.66   26.4
+
+== C. Leakage decomposition with county-by-neighbour linear trends ==
+
+-- manufacturing --
+                   all_counties never_adopti..
+Dependent Var.:              ly             ly
+                                              
+rps_adoption     0.0005 (0.028)               
+nbr_rps_adoption  0.013 (0.014) -0.007 (0.029)
+Fixed-Effects:   -------------- --------------
+cn                          Yes            Yes
+division-year               Yes            Yes
+Varying Slopes:  -------------- --------------
+year (cn)                   Yes            Yes
+________________ ______________ ______________
+S.E.: Clustered       by: state      by: state
+Observations             46,321         18,909
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+-- energy_intensive --
+                   all_counties never_adopti..
+Dependent Var.:              ly             ly
+                                              
+rps_adoption     -0.008 (0.034)               
+nbr_rps_adoption -0.005 (0.025) -0.043 (0.056)
+Fixed-Effects:   -------------- --------------
+cn                          Yes            Yes
+division-year               Yes            Yes
+Varying Slopes:  -------------- --------------
+year (cn)                   Yes            Yes
+________________ ______________ ______________
+S.E.: Clustered       by: state      by: state
+Observations             46,321         18,909
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

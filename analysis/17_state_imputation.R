@@ -93,13 +93,14 @@ impute <- function(d, trend, window = Inf, control = FALSE, min_pre = 5L) {
 
 boot_impute <- function(d, reps = 499, ...) {
   d <- copy(d)[, unit := state]
-  est <- impute(d, ...)
+  args <- list(...)  # captured here: inside replicate(), ... would not reach impute()
+  est <- do.call(impute, c(list(d), args))
   states <- unique(d$state)
   bs <- t(replicate(reps, {
     pick <- sample(states, length(states), replace = TRUE)
     dd <- rbindlist(lapply(seq_along(pick), function(k)
       d[state == pick[k]][, unit := paste(state, k)]))
-    r <- tryCatch(impute(dd, ...), error = function(e) NULL)
+    r <- tryCatch(do.call(impute, c(list(dd), args)), error = function(e) NULL)
     if (is.null(r)) c(NA, NA) else c(r$att, r$att12)
   }))
   list(est = est, se = apply(bs, 2, sd, na.rm = TRUE))

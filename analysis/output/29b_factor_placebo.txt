@@ -1,0 +1,8 @@
+l_mfg  ife  factors = 1        held out last 3 pre-adoption years: placebo =  0.0053 (SE 0.0154, p = 0.730)
+l_mfg  ife  factors = 1        held out last 5 pre-adoption years: placebo =  0.0098 (SE 0.0205, p = 0.635)
+l_mfg  mc   lambda = 0.000675  held out last 3 pre-adoption years: placebo = -0.0573 (SE 0.0170, p = 0.001)
+l_mfg  mc   lambda = 0.000675  held out last 5 pre-adoption years: placebo = -0.0638 (SE 0.0203, p = 0.002)
+l_ei   ife  factors = 1        held out last 3 pre-adoption years: placebo = -0.0090 (SE 0.0257, p = 0.728)
+l_ei   ife  factors = 1        held out last 5 pre-adoption years: placebo = -0.0181 (SE 0.0334, p = 0.587)
+l_ei   mc   lambda = 0.000973  held out last 3 pre-adoption years: placebo = -0.0565 (SE 0.0238, p = 0.018)
+l_ei   mc   lambda = 0.000973  held out last 5 pre-adoption years: placebo = -0.0686 (SE 0.0319, p = 0.031)

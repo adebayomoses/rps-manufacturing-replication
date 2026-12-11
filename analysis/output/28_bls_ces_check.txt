@@ -1,0 +1,17 @@
+CES series: 51 states, 1990 - 2022 ; state-years with fewer than 12 months: 0 
+
+== 1. Agreement with the county-based series ==
+Correlation of log levels: 0.999; of within-state deviations: 0.968; of annual log changes: 0.707
+Mean ratio CBP-based / CES employment: 0.958
+
+== 2. 1990-1996 divergence, adopters vs never-adopters (log points a year) ==
+l_mfg : -0.0226 (SE 0.0062) 
+l_ces : -0.0187 (SE 0.0059) 
+
+== 3. TWFE and state trends, CES employment ==
+l_mfg  TWFE -0.096* (0.037) | state trends 0.005 (0.014)
+l_ces  TWFE -0.087* (0.035) | state trends -0.002 (0.015)
+
+== 4. Preferred estimator, CES employment (block bootstrap, 499) ==
+l_mfg  ATT(0-12) = 0.031 (0.026)  adopters = 31
+l_ces  ATT(0-12) = 0.019 (0.027)  adopters = 31

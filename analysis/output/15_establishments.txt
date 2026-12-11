@@ -1,30 +1,30 @@
 == 1-2. Clean pairs (adoption 2003-2015, 345 pairs), imputation ==
-manufacturing        lest   trends=FALSE ATT =  -0.096 (boot SE 0.022)
-manufacturing        lest   trends=TRUE  ATT =  -0.072 (boot SE 0.057)
-manufacturing        lemp   trends=FALSE ATT =  -0.101 (boot SE 0.067)
-manufacturing        lemp   trends=TRUE  ATT =   0.051 (boot SE 0.112)
-manufacturing        lsize  trends=FALSE ATT =  -0.005 (boot SE 0.068)
-manufacturing        lsize  trends=TRUE  ATT =   0.123 (boot SE 0.110)
-other_manufacturing  lest   trends=FALSE ATT =  -0.086 (boot SE 0.018)
+manufacturing        lest   trends=FALSE ATT =  -0.096 (boot SE 0.021)
+manufacturing        lest   trends=TRUE  ATT =  -0.072 (boot SE 0.054)
+manufacturing        lemp   trends=FALSE ATT =  -0.101 (boot SE 0.071)
+manufacturing        lemp   trends=TRUE  ATT =   0.051 (boot SE 0.128)
+manufacturing        lsize  trends=FALSE ATT =  -0.005 (boot SE 0.064)
+manufacturing        lsize  trends=TRUE  ATT =   0.123 (boot SE 0.114)
+other_manufacturing  lest   trends=FALSE ATT =  -0.086 (boot SE 0.019)
 other_manufacturing  lest   trends=TRUE  ATT =  -0.039 (boot SE 0.054)
-other_manufacturing  lemp   trends=FALSE ATT =  -0.013 (boot SE 0.081)
+other_manufacturing  lemp   trends=FALSE ATT =  -0.013 (boot SE 0.080)
 other_manufacturing  lemp   trends=TRUE  ATT =  -0.042 (boot SE 0.238)
-other_manufacturing  lsize  trends=FALSE ATT =   0.073 (boot SE 0.083)
-other_manufacturing  lsize  trends=TRUE  ATT =  -0.002 (boot SE 0.218)
-energy_intensive     lest   trends=FALSE ATT =  -0.044 (boot SE 0.038)
-energy_intensive     lest   trends=TRUE  ATT =   0.005 (boot SE 0.077)
-energy_intensive     lemp   trends=FALSE ATT =  -0.216 (boot SE 0.089)
-energy_intensive     lemp   trends=TRUE  ATT =   0.485 (boot SE 0.283)
-energy_intensive     lsize  trends=FALSE ATT =  -0.172 (boot SE 0.071)
-energy_intensive     lsize  trends=TRUE  ATT =   0.480 (boot SE 0.244)
+other_manufacturing  lsize  trends=FALSE ATT =   0.073 (boot SE 0.080)
+other_manufacturing  lsize  trends=TRUE  ATT =  -0.002 (boot SE 0.206)
+energy_intensive     lest   trends=FALSE ATT =  -0.044 (boot SE 0.040)
+energy_intensive     lest   trends=TRUE  ATT =   0.005 (boot SE 0.082)
+energy_intensive     lemp   trends=FALSE ATT =  -0.216 (boot SE 0.096)
+energy_intensive     lemp   trends=TRUE  ATT =   0.485 (boot SE 0.280)
+energy_intensive     lsize  trends=FALSE ATT =  -0.172 (boot SE 0.073)
+energy_intensive     lsize  trends=TRUE  ATT =   0.480 (boot SE 0.251)
 
 == 3. Ending in 2016 (clean pairs adopting 2003-2012) ==
-manufacturing        trends=FALSE ATT =  -0.059 (boot SE 0.016)
-manufacturing        trends=TRUE  ATT =  -0.044 (boot SE 0.042)
-other_manufacturing  trends=FALSE ATT =  -0.052 (boot SE 0.019)
-other_manufacturing  trends=TRUE  ATT =  -0.017 (boot SE 0.041)
+manufacturing        trends=FALSE ATT =  -0.059 (boot SE 0.018)
+manufacturing        trends=TRUE  ATT =  -0.044 (boot SE 0.045)
+other_manufacturing  trends=FALSE ATT =  -0.052 (boot SE 0.016)
+other_manufacturing  trends=TRUE  ATT =  -0.017 (boot SE 0.044)
 
 == 4. State-level establishment counts, 1998-2022 ==
 l_est      TWFE -0.047* (0.023) | trends -0.002 (0.009) | CS -0.069 (0.024), pre-mean 0.018
 l_est_ei   TWFE -0.048+ (0.024) | trends -0.048* (0.023) | CS -0.033 (0.024), pre-mean 0.022
-l_est_oth  TWFE -0.046+ (0.024) | trends 0.006 (0.009) | CS -0.072 (0.025), pre-mean 0.017
+l_est_oth  TWFE -0.046+ (0.024) | trends 0.006 (0.009) | CS -0.072 (0.026), pre-mean 0.017

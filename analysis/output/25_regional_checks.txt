@@ -1,0 +1,26 @@
+== Preferred estimator, ATT(0-12), block bootstrap SE (499) ==
+Baseline                                 l_mfg    0.031 (0.025)  adopters = 31
+Division-by-year effects                 l_mfg   -0.003 (0.033)  adopters = 28
+Drop the South                           l_mfg    0.055 (0.037)  adopters = 25
+Drop Texas                               l_mfg    0.033 (0.026)  adopters = 30
+Treatment from first compliance year     l_mfg    0.037 (0.024)  adopters = 30
+Baseline                                 l_ei    -0.001 (0.031)  adopters = 31
+Division-by-year effects                 l_ei    -0.023 (0.038)  adopters = 28
+Drop the South                           l_ei    -0.032 (0.050)  adopters = 25
+Drop Texas                               l_ei    -0.001 (0.034)  adopters = 30
+Treatment from first compliance year     l_ei    -0.027 (0.033)  adopters = 30
+
+== Leave one adopter out (manufacturing employment, point estimates) ==
+   dropped  att12
+    <char>  <num>
+1:      HI 0.0187
+2:      CT 0.0232
+3:      NJ 0.0265
+4:      KS 0.0363
+5:      NV 0.0366
+6:      AZ 0.0369
+Range: 0.019 to 0.037
+
+== TWFE and state trends with division-by-year effects ==
+l_mfg  TWFE -0.096* (0.037) | TWFE + div-year -0.090* (0.030) | trends 0.005 (0.014) | trends + div-year -0.002 (0.017) | TWFE no South -0.172* (0.042)
+l_ei   TWFE -0.082 (0.050) | TWFE + div-year -0.044 (0.050) | trends 0.024 (0.018) | trends + div-year 0.017 (0.020) | TWFE no South -0.140+ (0.075)
