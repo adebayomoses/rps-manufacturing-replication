@@ -1,0 +1,44 @@
+== A. Losses in jobs (or $ million), old and corrected base ==
+                                     item    beta   pct    old    new
+                                   <char>   <num> <num>  <num>  <num>
+1:                Callaway-Sant'Anna loss -0.0780 -7.50 633541 684935
+2:                              TWFE loss -0.0958 -9.14 771330 848879
+3:     Robust bound, M = 0, manufacturing -0.0322 -3.17 267665 276429
+4:  Robust bound, M = 0, energy-intensive -0.0263 -2.59  37640  38643
+5: Robust bound, M = 0, real mfg GDP ($m) -0.0540 -5.25  93114  98276
+6:             MDE, state trends (2.8 SE) -0.0380 -3.73 314611 326788
+7:                Cost channel, 0.3% loss -0.0030 -0.30  25330  25406
+
+== B. Pre-adoption slope of the event study (log points per year, k = -7..-1) ==
+Adopters in balanced window (adopted 1997-2010): 29
+  full      -0.0096 (SE 0.0048)
+  balanced  -0.0092 (SE 0.0052)
+  diff      0.0004 (SE 0.0006)
+Coefficients, full and balanced:
+        k    full balanced
+    <int>   <num>    <num>
+ 1:    -7  0.0655   0.0648
+ 2:    -6  0.0482   0.0472
+ 3:    -5  0.0356   0.0333
+ 4:    -4  0.0209   0.0177
+ 5:    -3  0.0123   0.0095
+ 6:    -2  0.0062   0.0046
+ 7:     0 -0.0034  -0.0033
+ 8:     1 -0.0130  -0.0146
+ 9:     2 -0.0281  -0.0284
+10:     3 -0.0363  -0.0362
+11:     4 -0.0414  -0.0417
+12:     5 -0.0546  -0.0552
+13:     6 -0.0588  -0.0583
+14:     7 -0.0714  -0.0717
+15:     8 -0.0778  -0.0778
+16:     9 -0.0860  -0.0860
+17:    10 -0.0871  -0.0871
+18:    11 -0.0933  -0.0933
+19:    12 -0.0955  -0.0955
+
+== C. Callaway-Sant'Anna ATT, not-yet-treated vs never-treated controls ==
+l_mfg  nevertreated   ATT -0.0781 (SE 0.0387) = -7.5%
+l_mfg  notyettreated  ATT -0.0692 (SE 0.0376) = -6.7%
+l_ei   nevertreated   ATT -0.0785 (SE 0.0498) = -7.5%
+l_ei   notyettreated  ATT -0.0651 (SE 0.0443) = -6.3%

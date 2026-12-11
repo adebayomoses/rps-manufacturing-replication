@@ -91,6 +91,8 @@ Each script can also be run on its own from the `analysis` folder, in the order 
 | Bias-corrected preferred estimate with joint bootstrap (Table A2), wave differences in the post-2003 slope, curvature of the pre-adoption coefficients | 30_referee_round3.R |
 | One-sided smoothness bounds (counterfactual decline may only slow), Section 6.2 | 31_onesided_bounds.R |
 | Linear and quadratic projections of the pre-adoption coefficients (Section 6.2 footnote) | 32_quadratic_projection.R |
+| Preferred estimate by adoption wave and without voluntary-goal control states (Table A2, Table 5 row) | 33_waves_voluntary.R |
+| Job and dollar conversions on a counterfactual base; event study on a balanced window; Callaway-Sant'Anna with not-yet-treated controls (Sections 6.1-6.2, Table A2 row) | 34_jobs_balanced_nyt.R |
 
 ## Citing the packages
 

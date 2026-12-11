@@ -38,7 +38,9 @@ scripts <- c(
   "29b_factor_placebo.R",      # Table A4 out-of-sample factor placebo (needs 27)
   "30_referee_round3.R",        # Table A2 bias-corrected rows, wave differences, pre-trend curvature (needs 20)
   "31_onesided_bounds.R",      # Section 6.2 one-sided smoothness bounds (needs 20)
-  "32_quadratic_projection.R"  # Section 6.2 footnote, quadratic projection (needs 20)
+  "32_quadratic_projection.R", # Section 6.2 footnote, quadratic projection (needs 20)
+  "33_waves_voluntary.R",      # Table A2 wave and voluntary-goal rows
+  "34_jobs_balanced_nyt.R"     # job conversions, balanced event window, not-yet-treated CS
 )
 dir.create("output", showWarnings = FALSE)
 rscript <- file.path(R.home("bin"), "Rscript")
