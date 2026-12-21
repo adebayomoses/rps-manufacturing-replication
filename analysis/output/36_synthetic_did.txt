@@ -1,0 +1,89 @@
+== A. Simulated data: true effect -0.05 ==
+no selection
+        SDID      SC     DID
+mean -0.0503 -0.0503 -0.0508
+sd    0.0061  0.0041  0.0260
+selection on a common factor
+        SDID      SC     DID
+mean -0.0558 -0.0514 -0.0813
+sd    0.0058  0.0042  0.0263
+
+== B/C. l_mfg: 31 adopters, 18 controls ==
+estimate       SDID  -0.0213 (boot 0.0173, jack 0.0167) =  -2.1% [-5.4, +1.3]  p = 0.219  adopters 31  failed 0
+estimate       SC    -0.0385 (boot 0.0698, jack 0.0767) =  -3.8% [-16.1, +10.3]  p = 0.581  adopters 31  failed 0
+estimate       DID   -0.1177 (boot 0.0496, jack 0.0500) = -11.1% [-19.3, -2.0]  p = 0.018  adopters 31  failed 0
+estimate       TimeW -0.0581 (boot 0.0281, jack 0.0277) =  -5.6% [-10.7, -0.3]  p = 0.039  adopters 31  failed 0
+estimate       UnitW -0.0369 (boot 0.0232, jack 0.0225) =  -3.6% [-7.9, +0.9]  p = 0.112  adopters 31  failed 0
+hold-out 3y    SDID  -0.0133 (boot 0.0086, jack 0.0089) =  -1.3% [-3.0, +0.4]  p = 0.121  adopters 28  failed 0
+hold-out 3y    SC    -0.0176 (boot 0.0675, jack 0.0719) =  -1.7% [-13.9, +12.2]  p = 0.795  adopters 28  failed 0
+hold-out 3y    DID   -0.0806 (boot 0.0295, jack 0.0301) =  -7.7% [-12.9, -2.3]  p = 0.006  adopters 28  failed 0
+hold-out 3y    TimeW -0.0205 (boot 0.0095, jack 0.0095) =  -2.0% [-3.8, -0.2]  p = 0.032  adopters 28  failed 0
+hold-out 3y    UnitW -0.0323 (boot 0.0120, jack 0.0118) =  -3.2% [-5.4, -0.9]  p = 0.007  adopters 28  failed 0
+hold-out 5y    SDID  -0.0204 (boot 0.0122, jack 0.0129) =  -2.0% [-4.3, +0.4]  p = 0.095  adopters 24  failed 0
+hold-out 5y    SC    -0.0184 (boot 0.0698, jack 0.0692) =  -1.8% [-14.4, +12.6]  p = 0.792  adopters 24  failed 0
+hold-out 5y    DID   -0.0799 (boot 0.0313, jack 0.0328) =  -7.7% [-13.2, -1.8]  p = 0.011  adopters 24  failed 0
+hold-out 5y    TimeW -0.0330 (boot 0.0154, jack 0.0163) =  -3.3% [-6.1, -0.3]  p = 0.032  adopters 24  failed 0
+hold-out 5y    UnitW -0.0355 (boot 0.0134, jack 0.0139) =  -3.5% [-6.0, -0.9]  p = 0.008  adopters 24  failed 0
+hold-out 8y    SDID  -0.0247 (boot 0.0142, jack 0.0137) =  -2.4% [-5.1, +0.3]  p = 0.081  adopters 23  failed 0
+hold-out 8y    SC    -0.0514 (boot 0.0508, jack 0.0494) =  -5.0% [-14.0, +4.9]  p = 0.312  adopters 23  failed 0
+hold-out 8y    DID   -0.0819 (boot 0.0361, jack 0.0368) =  -7.9% [-14.2, -1.1]  p = 0.023  adopters 23  failed 0
+hold-out 8y    TimeW -0.0365 (boot 0.0186, jack 0.0185) =  -3.6% [-7.0, +0.0]  p = 0.050  adopters 23  failed 0
+hold-out 8y    UnitW -0.0393 (boot 0.0199, jack 0.0187) =  -3.8% [-7.5, -0.0]  p = 0.049  adopters 23  failed 0
+
+Solver check, 2004 cohort: largest difference in unit weights 0.00000
+
+-- D. By cohort: estimate, pre-adoption gap slope per year, effective number of controls, top weight --
+    cohort     n     w    sdid   slope   rmse  neff    top top_w time_w_last3
+    <char> <int> <int>   <num>   <num>  <num> <num> <char> <num>        <num>
+ 1:   1997     3    39  0.0054 -0.0024 0.0241  12.8     FL  0.13         1.00
+ 2:   1998     1    13  0.0096 -0.0276 0.0720   2.6     FL  0.55         1.00
+ 3:   1999     3    39 -0.0086 -0.0031 0.0186  11.0     FL  0.16         1.00
+ 4:   2002     1    13 -0.0826 -0.0019 0.0502   5.1     FL  0.33         1.00
+ 5:   2004     7    91 -0.0348 -0.0091 0.0517   7.8     FL  0.17         1.00
+ 6:   2005     2    26 -0.0250 -0.0002 0.0166  16.5     FL  0.09         1.00
+ 7:   2006     2    26 -0.0206  0.0004 0.0454  10.5     OK  0.15         1.00
+ 8:   2007     5    65 -0.0181 -0.0015 0.0205  14.1     SC  0.10         1.00
+ 9:   2008     3    39  0.0001 -0.0017 0.0213  11.6     SC  0.12         1.00
+10:   2009     2    26 -0.0437  0.0001 0.0274  14.2     WY  0.09         1.00
+11:   2015     1     8 -0.0744 -0.0004 0.0425  10.5     AR  0.18         0.71
+12:   2020     1     3  0.0172 -0.0024 0.0305   5.5     MS  0.29         0.98
+
+== B/C. l_ei: 31 adopters, 18 controls ==
+estimate       SDID  -0.0347 (boot 0.0311, jack 0.0327) =  -3.4% [-9.1, +2.7]  p = 0.264  adopters 31  failed 0
+estimate       SC    -0.0217 (boot 0.0703, jack 0.1010) =  -2.1% [-14.7, +12.3]  p = 0.758  adopters 31  failed 0
+estimate       DID   -0.1271 (boot 0.0656, jack 0.0669) = -11.9% [-22.6, +0.1]  p = 0.053  adopters 31  failed 0
+estimate       TimeW -0.0538 (boot 0.0376, jack 0.0378) =  -5.2% [-12.0, +2.0]  p = 0.153  adopters 31  failed 0
+estimate       UnitW -0.0560 (boot 0.0369, jack 0.0381) =  -5.4% [-12.0, +1.6]  p = 0.129  adopters 31  failed 0
+hold-out 3y    SDID  -0.0162 (boot 0.0127, jack 0.0141) =  -1.6% [-4.0, +0.9]  p = 0.203  adopters 28  failed 0
+hold-out 3y    SC    -0.0088 (boot 0.0583, jack 0.0742) =  -0.9% [-11.6, +11.1]  p = 0.880  adopters 28  failed 0
+hold-out 3y    DID   -0.0871 (boot 0.0430, jack 0.0429) =  -8.3% [-15.8, -0.3]  p = 0.043  adopters 28  failed 0
+hold-out 3y    TimeW -0.0264 (boot 0.0165, jack 0.0174) =  -2.6% [-5.7, +0.6]  p = 0.110  adopters 28  failed 0
+hold-out 3y    UnitW -0.0301 (boot 0.0179, jack 0.0173) =  -3.0% [-6.3, +0.5]  p = 0.093  adopters 28  failed 0
+hold-out 5y    SDID  -0.0207 (boot 0.0202, jack 0.0214) =  -2.0% [-5.9, +1.9]  p = 0.306  adopters 24  failed 0
+hold-out 5y    SC    -0.0034 (boot 0.0565, jack 0.0625) =  -0.3% [-10.8, +11.3]  p = 0.952  adopters 24  failed 0
+hold-out 5y    DID   -0.0919 (boot 0.0442, jack 0.0463) =  -8.8% [-16.4, -0.5]  p = 0.038  adopters 24  failed 0
+hold-out 5y    TimeW -0.0394 (boot 0.0243, jack 0.0246) =  -3.9% [-8.3, +0.8]  p = 0.105  adopters 24  failed 0
+hold-out 5y    UnitW -0.0381 (boot 0.0242, jack 0.0284) =  -3.7% [-8.2, +0.9]  p = 0.116  adopters 24  failed 0
+hold-out 8y    SDID  -0.0287 (boot 0.0251, jack 0.0261) =  -2.8% [-7.5, +2.1]  p = 0.253  adopters 23  failed 0
+hold-out 8y    SC    -0.0123 (boot 0.0549, jack 0.0588) =  -1.2% [-11.3, +10.0]  p = 0.823  adopters 23  failed 0
+hold-out 8y    DID   -0.0850 (boot 0.0453, jack 0.0472) =  -8.2% [-16.0, +0.4]  p = 0.061  adopters 23  failed 0
+hold-out 8y    TimeW -0.0446 (boot 0.0279, jack 0.0289) =  -4.4% [-9.5, +1.0]  p = 0.110  adopters 23  failed 0
+hold-out 8y    UnitW -0.0450 (boot 0.0304, jack 0.0345) =  -4.4% [-9.9, +1.5]  p = 0.138  adopters 23  failed 0
+
+Solver check, 2004 cohort: largest difference in unit weights 0.00040
+
+-- D. By cohort: estimate, pre-adoption gap slope per year, effective number of controls, top weight --
+    cohort     n     w    sdid   slope   rmse  neff    top top_w time_w_last3
+    <char> <int> <int>   <num>   <num>  <num> <num> <char> <num>        <num>
+ 1:   1997     3    39 -0.0097  0.0011 0.0091  17.7     SD  0.08         1.00
+ 2:   1998     1    13 -0.2203 -0.0079 0.0277  11.3     AK  0.17         0.98
+ 3:   1999     3    39 -0.0673 -0.0021 0.0156  17.4     ID  0.07         0.98
+ 4:   2002     1    13  0.0161 -0.0007 0.0300  14.0     ND  0.11         1.00
+ 5:   2004     7    91 -0.0394 -0.0031 0.0260  15.3     AK  0.11         1.00
+ 6:   2005     2    26 -0.0325 -0.0003 0.0369  16.1     ID  0.10         1.00
+ 7:   2006     2    26  0.0038 -0.0016 0.0404  14.0     UT  0.11         1.00
+ 8:   2007     5    65 -0.0355 -0.0009 0.0212  16.4     AL  0.07         1.00
+ 9:   2008     3    39 -0.0010 -0.0023 0.0307  13.5     AL  0.09         1.00
+10:   2009     2    26 -0.0411 -0.0024 0.0360  11.6     AK  0.18         1.00
+11:   2015     1     8 -0.0235 -0.0003 0.0403  13.8     AK  0.14         0.90
+12:   2020     1     3  0.0339 -0.0031 0.0559   5.7     SC  0.24         0.76

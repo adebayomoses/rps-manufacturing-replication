@@ -1,0 +1,180 @@
+
+== l_mfg ==
+             spec        est       b     se   pct    lo    hi     p adopters
+           <char>     <char>   <num>  <num> <num> <num> <num> <num>    <int>
+             base  preferred  0.0314 0.0257   3.2  -1.9   8.5 0.222       32
+             base     twfe_A -0.0958 0.0367  -9.1 -15.4  -2.3 0.009       32
+         controls  preferred  0.0321 0.0243   3.3  -1.5   8.3 0.186       32
+         controls restr_coef  0.0057 0.0172   0.6  -2.8   4.0 0.739       32
+         controls     twfe_A -0.0404 0.0338  -4.0 -10.1   2.6 0.232       32
+         controls    twfe_RC -0.1288 0.0401 -12.1 -18.7  -4.9 0.001       32
+         controls    twfe_RG -0.1547 0.0344 -14.3 -19.9  -8.4 0.000       32
+         controls    twfe_AB -0.1428 0.0252 -13.3 -17.5  -8.9 0.000       32
+           censor  preferred  0.0260 0.0278   2.6  -2.8   8.4 0.351       32
+           censor     twfe_A -0.0712 0.0362  -6.9 -13.2   0.0 0.049       32
+     drop_rggi_ca  preferred  0.0093 0.0310   0.9  -5.0   7.2 0.764       20
+     drop_rggi_ca     twfe_A -0.0565 0.0444  -5.5 -13.4   3.1 0.203       20
+       drop_restr  preferred  0.0053 0.0347   0.5  -6.1   7.6 0.879       16
+       drop_restr     twfe_A -0.0373 0.0467  -3.7 -12.1   5.6 0.423       16
+         drop_all  preferred  0.0071 0.0425   0.7  -7.3   9.5 0.868       13
+         drop_all     twfe_A -0.0265 0.0537  -2.6 -12.3   8.2 0.622       13
+ drop_restr_broad  preferred  0.0297 0.0485   3.0  -6.3  13.3 0.539       10
+ drop_restr_broad     twfe_A -0.0741 0.0516  -7.1 -16.1   2.7 0.151       10
+       only_restr  preferred  0.0605 0.0296   6.2   0.2  12.6 0.041       16
+       only_restr     twfe_A -0.1895 0.0479 -17.3 -24.7  -9.1 0.000       16
+             spec        est       b     se   pct    lo    hi     p adopters
+ controls failed
+    <int>  <int>
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+ controls failed
+
+== l_ei ==
+             spec        est       b     se   pct    lo    hi     p adopters
+           <char>     <char>   <num>  <num> <num> <num> <num> <num>    <int>
+             base  preferred -0.0015 0.0319  -0.1  -6.2   6.3 0.963       32
+             base     twfe_A -0.0821 0.0498  -7.9 -16.5   1.6 0.099       32
+         controls  preferred -0.0033 0.0325  -0.3  -6.5   6.2 0.918       32
+         controls restr_coef -0.0143 0.0273  -1.4  -6.5   4.0 0.601       32
+         controls     twfe_A -0.0097 0.0413  -1.0  -8.7   7.4 0.814       32
+         controls    twfe_RC -0.1744 0.0411 -16.0 -22.5  -9.0 0.000       32
+         controls    twfe_RG -0.2036 0.0384 -18.4 -24.3 -12.0 0.000       32
+         controls    twfe_AB -0.0070 0.0269  -0.7  -5.8   4.7 0.794       32
+           censor  preferred  0.0085 0.0326   0.9  -5.4   7.5 0.793       32
+           censor     twfe_A -0.0550 0.0480  -5.4 -13.9   4.0 0.252       32
+     drop_rggi_ca  preferred  0.0033 0.0432   0.3  -7.8   9.2 0.939       20
+     drop_rggi_ca     twfe_A -0.0478 0.0576  -4.7 -14.8   6.7 0.406       20
+       drop_restr  preferred  0.0087 0.0471   0.9  -8.0  10.6 0.854       16
+       drop_restr     twfe_A  0.0004 0.0538   0.0 -10.0  11.2 0.995       16
+         drop_all  preferred -0.0040 0.0505  -0.4  -9.8  10.0 0.937       13
+         drop_all     twfe_A -0.0022 0.0607  -0.2 -11.4  12.4 0.972       13
+ drop_restr_broad  preferred  0.0202 0.0618   2.0  -9.6  15.2 0.744       10
+ drop_restr_broad     twfe_A -0.0379 0.0586  -3.7 -14.2   8.0 0.518       10
+       only_restr  preferred -0.0164 0.0362  -1.6  -8.4   5.6 0.650       16
+       only_restr     twfe_A -0.2199 0.0626 -19.7 -29.0  -9.3 0.000       16
+             spec        est       b     se   pct    lo    hi     p adopters
+ controls failed
+    <int>  <int>
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+ controls failed
+
+== l_pind ==
+             spec        est       b     se   pct    lo    hi     p adopters
+           <char>     <char>   <num>  <num> <num> <num> <num> <num>    <int>
+             base  preferred -0.0052 0.0502  -0.5  -9.8   9.8 0.917       32
+             base      early  0.0596 0.0298   6.1   0.1  12.5 0.046       32
+             base     twfe_A  0.0186 0.0303   1.9  -4.0   8.1 0.539       32
+         controls  preferred -0.0124 0.0478  -1.2 -10.1   8.5 0.795       32
+         controls restr_coef -0.0512 0.0290  -5.0 -10.2   0.6 0.077       32
+         controls     twfe_A  0.0298 0.0339   3.0  -3.6  10.1 0.379       32
+         controls    twfe_RC -0.0371 0.0397  -3.6 -10.9   4.2 0.350       32
+         controls    twfe_RG -0.0227 0.0453  -2.2 -10.6   6.8 0.616       32
+         controls    twfe_AB  0.1725 0.0272  18.8  12.7  25.3 0.000       32
+           censor  preferred -0.0103 0.0528  -1.0 -10.7   9.8 0.846       32
+           censor      early  0.0618 0.0314   6.4   0.0  13.1 0.049       32
+           censor     twfe_A  0.0220 0.0327   2.2  -4.1   9.0 0.501       32
+     drop_rggi_ca  preferred -0.0275 0.0639  -2.7 -14.2  10.3 0.667       20
+     drop_rggi_ca      early  0.0680 0.0392   7.0  -0.9  15.6 0.083       20
+     drop_rggi_ca     twfe_A  0.0081 0.0419   0.8  -7.1   9.4 0.846       20
+       drop_restr  preferred -0.0409 0.0700  -4.0 -16.3  10.1 0.559       16
+       drop_restr      early  0.0312 0.0281   3.2  -2.4   9.0 0.267       16
+       drop_restr     twfe_A  0.0174 0.0461   1.8  -7.0  11.4 0.706       16
+         drop_all  preferred -0.0565 0.0840  -5.5 -19.8  11.4 0.501       13
+         drop_all      early  0.0358 0.0347   3.6  -3.2  10.9 0.303       13
+         drop_all     twfe_A  0.0103 0.0552   1.0  -9.3  12.6 0.852       13
+ drop_restr_broad  preferred -0.0266 0.0931  -2.6 -18.9  16.9 0.775       10
+ drop_restr_broad      early  0.0455 0.0401   4.7  -3.3  13.2 0.256       10
+ drop_restr_broad     twfe_A  0.0352 0.0662   3.6  -9.0  17.9 0.595       10
+       only_restr  preferred  0.0057 0.0543   0.6  -9.6  11.9 0.917       16
+       only_restr      early  0.0881 0.0478   9.2  -0.6  19.9 0.066       16
+       only_restr     twfe_A  0.0060 0.0389   0.6  -6.8   8.6 0.877       16
+             spec        est       b     se   pct    lo    hi     p adopters
+ controls failed
+    <int>  <int>
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+       18      0
+ controls failed
+
+Policy overlap (RPS year g, restructuring year, RGGI):
+     state     g restr   rggi
+    <char> <int> <num> <lgcl>
+ 1:     MA  1997  1998   TRUE
+ 2:     ME  1997  2000   TRUE
+ 3:     CT  1998  2000   TRUE
+ 4:     NJ  1999  2000   TRUE
+ 5:     TX  1999  2002  FALSE
+ 6:     MD  2004  2000   TRUE
+ 7:     NY  2004  1998   TRUE
+ 8:     PA  2004  1999  FALSE
+ 9:     RI  2004  1997   TRUE
+10:     DC  2005  2001  FALSE
+11:     DE  2005  2000   TRUE
+12:     IL  2007  2000  FALSE
+13:     NH  2007  2001   TRUE
+14:     OR  2007  2002  FALSE
+15:     MI  2008  2002  FALSE
+16:     OH  2008  2001  FALSE
+17:     VT  2015    NA   TRUE
+18:     VA  2020    NA   TRUE

@@ -1,0 +1,94 @@
+     naics                                                      name     share
+    <char>                                                    <char>     <num>
+ 1: 331313          Alumina refining and primary aluminum production 14.388203
+ 2: 325120                              Industrial gas manufacturing 12.021828
+ 3: 327310                                      Cement manufacturing  7.404436
+ 4: 312113                                         Ice manufacturing  5.902171
+ 5: 327213                             Glass container manufacturing  4.769715
+ 6: 327410                                        Lime manufacturing  4.699215
+ 7: 325180              Other basic inorganic chemical manufacturing  4.165034
+ 8: 334413            Semiconductor and related device manufacturing  3.967402
+ 9: 321219                  Reconstituted wood product manufacturing  3.746866
+10: 327212 Other pressed and blown glass and glassware manufacturing  3.709261
+11: 331511                                            Iron foundries  3.686620
+12: 326160                             Plastics bottle manufacturing  3.637907
+13: 313110                             Fiber, yarn, and thread mills  3.517192
+14: 322130                                          Paperboard mills  3.437599
+15: 327993                                Mineral wool manufacturing  3.418443
+16:  32212                                               Paper mills  3.227249
+17: 325311                      Nitrogenous fertilizer manufacturing  3.199399
+18: 331410  Nonferrous metal (except aluminum) smelting and refining  3.124292
+19: 331110         Iron and steel mills and ferroalloy manufacturing  3.106164
+20: 335991                 Carbon and graphite product manufacturing  3.005129
+     naics                                                      name     share
+      ship_bn           group
+        <num>          <char>
+ 1:  4.506275      nonferrous
+ 2:  8.758044 gases_chemicals
+ 3:  8.699569     cement_lime
+ 4:  0.844147   other_exposed
+ 5:  5.074286           glass
+ 6:  2.193260     cement_lime
+ 7: 28.243516 gases_chemicals
+ 8: 47.018682   other_exposed
+ 9:  7.545293   other_exposed
+10:  3.404533           glass
+11:  9.005268 steel_foundries
+12: 10.977989   other_exposed
+13:  7.178255   other_exposed
+14: 28.996521     paper_mills
+15:  6.100964           glass
+16: 41.937301     paper_mills
+17:  6.434396 gases_chemicals
+18:  8.768739      nonferrous
+19: 79.606413 steel_foundries
+20:  3.129616   other_exposed
+      ship_bn           group
+
+Fill checked on published cells (correlation, fitted / actual total):
+     year     r ratio
+    <int> <num> <num>
+ 1:  1998 0.994  1.03
+ 2:  1999 0.997  1.03
+ 3:  2000 0.996  1.01
+ 4:  2001 0.995  1.02
+ 5:  2002 0.995  1.03
+ 6:  2003 0.994  1.02
+ 7:  2004 0.995  1.04
+ 8:  2005 0.994  1.03
+ 9:  2006 0.995  1.03
+10:  2007 0.996  1.04
+11:  2008 0.995  1.03
+12:  2009 0.995  1.05
+13:  2010 0.994  1.03
+14:  2011 0.996  1.03
+15:  2012 0.996  1.03
+16:  2013 0.997  1.07
+17:  2014 0.996  1.03
+18:  2015 0.992  1.03
+19:  2016 0.992  1.02
+
+National totals:
+     year exposed filled   est   big      mfg
+    <int>   <num>  <num> <num> <num>    <num>
+ 1:  1998 1023711  0.765  7831  4042 16950572
+ 2:  1999  994560  0.759  8223  4024 16660797
+ 3:  2000  974666  0.766  8504  4098 16474968
+ 4:  2001  962431  0.759  8818  4109 15951745
+ 5:  2002  836677  0.786  8321  3864 14394866
+ 6:  2003  792225  0.759  7869  3736 14134025
+ 7:  2004  767769  0.779  7767  3632 13825159
+ 8:  2005  747148  0.783  7601  3566 13672005
+ 9:  2006  730060  0.792  7524  3552 13637233
+10:  2007  705919  0.817  7527  3507 13317047
+11:  2008  682069  0.818  7302  3520 13098758
+12:  2009  601499  0.809  6886  3294 11636928
+13:  2010  560086  0.811  6774  3169 10858109
+14:  2011  564532  0.824  6674  3175 10981003
+15:  2012  561266  0.830  6521  3187 11187379
+16:  2013  565337  0.853  6480  3116 11282513
+17:  2014  573386  0.832  6434  3117 11422090
+18:  2015  560990  0.757  6458  3109 11610097
+19:  2016  549619  0.731  6514  3116 11593586
+
+Total manufacturing vs the paper's panel: correlation of logs 1  ratio 1.002 

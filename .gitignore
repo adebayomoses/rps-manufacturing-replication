@@ -6,6 +6,7 @@
 
 # Large or regenerated files
 data/cbp_raw/*.zip
+data/efsy_raw/
 analysis/output/*.rds
 analysis/output/*.err
 *.Rcheck/

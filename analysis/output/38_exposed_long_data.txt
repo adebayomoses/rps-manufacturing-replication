@@ -1,0 +1,77 @@
+Key: <ind>
+       ind                                          name  e1990  e1997  e1998
+    <char>                                        <char>  <num>  <num>  <num>
+ 1: 312113                             Ice manufacturing   4408   4763   4719
+ 2: 313110                 Fiber, yarn, and thread mills 107743  80861  84766
+ 3: 321219      Reconstituted wood product manufacturing  21537  26112  24994
+ 4:   3221              Pulp, paper and paperboard mills 202178 174215 187514
+ 5: 325120                  Industrial gas manufacturing  13734  12385  12793
+ 6: 325180  Other basic inorganic chemical manufacturing  76807  60094  63557
+ 7: 325311          Nitrogenous fertilizer manufacturing   7154   5631   5892
+ 8: 326160                 Plastics bottle manufacturing  24407  34287  34797
+ 9: 327212 Other pressed and blown glass and glassware m  36728  36375  37079
+10: 327213                 Glass container manufacturing  37597  21471  20043
+11: 327310                          Cement manufacturing      0      0  16724
+12: 327410                            Lime manufacturing   5064   5511   5186
+13: 327993                    Mineral wool manufacturing  20894  21330  21723
+14: 331110 Iron and steel mills and ferroalloy manufactu 195748 150725 148892
+15: 331313 Alumina refining and primary aluminum product  25718  20274  19405
+16: 331410 Nonferrous metal (except aluminum) smelting a  15733  15551  15821
+17: 331511                                Iron foundries  88006  85258  85570
+18: 334413 Semiconductor and related device manufacturin 181275 192001 208104
+19: 335991     Carbon and graphite product manufacturing   9925  10578  11335
+     e2016 ratio   keep
+     <num> <num> <lgcl>
+ 1:   4468 0.991   TRUE
+ 2:  25116 1.048   TRUE
+ 3:  14681 0.957   TRUE
+ 4: 102968 1.076   TRUE
+ 5:  13929 1.033   TRUE
+ 6:  38582 1.058   TRUE
+ 7:   6059 1.046   TRUE
+ 8:  30601 1.015   TRUE
+ 9:  13725 1.019   TRUE
+10:  15153 0.933   TRUE
+11:  13052   Inf  FALSE
+12:   4360 0.941   TRUE
+13:  14842 1.018   TRUE
+14:  93677 0.988   TRUE
+15:   5365 0.957   TRUE
+16:   9080 1.017   TRUE
+17:  33512 1.004   TRUE
+18: 102664 1.084   TRUE
+19:   8457 1.072   TRUE
+
+Spread across states of yearly log changes (the classification change is 1997-98):
+     year    sd   iqr national
+    <int> <num> <num>    <num>
+ 1:  1991 0.702 0.082  1041157
+ 2:  1992 0.707 0.087  1023458
+ 3:  1993 0.732 0.079   990242
+ 4:  1994 0.183 0.076   984678
+ 5:  1995 0.137 0.082   986623
+ 6:  1996 0.201 0.078   995584
+ 7:  1997 0.141 0.086   957422
+ 8:  1998 0.186 0.093   992190
+ 9:  1999 0.102 0.051   974481
+10:  2000 0.167 0.094   958007
+11:  2001 0.118 0.064   940971
+12:  2002 0.290 0.150   820500
+13:  2003 0.166 0.138   779621
+14:  2004 0.175 0.108   742191
+15:  2005 0.128 0.116   718992
+16:  2006 0.097 0.075   707964
+17:  2007 0.183 0.101   686280
+18:  2008 0.301 0.138   659636
+19:  2009 0.147 0.122   585609
+20:  2010 0.164 0.075   552967
+21:  2011 0.116 0.073   555441
+22:  2012 0.248 0.102   549647
+23:  2013 0.088 0.066   543565
+24:  2014 0.165 0.082   557677
+25:  2015 0.205 0.070   548596
+26:  2016 0.087 0.098   537239
+     year    sd   iqr national
+
+Against 38a (own fill; 38a adds cement, leaves out pulp): correlation of logs 0.997  ratio 0.975 
+states in panel: 50 

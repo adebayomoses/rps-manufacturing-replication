@@ -1,0 +1,20 @@
+l_mfg  H=3 (adopters 27) linear    false effect +0.1% (SE 0.8) [-1.5, +1.8] p=0.879
+l_mfg  H=3 (adopters 27) quadratic false effect -0.7% (SE 1.2) [-3.1, +1.7] p=0.556
+l_mfg  H=5 (adopters 24) linear    false effect -0.6% (SE 1.5) [-3.5, +2.3] p=0.673
+l_mfg  H=5 (adopters 24) quadratic false effect -1.5% (SE 1.9) [-5.0, +2.2] p=0.424
+l_mfg  H=8 (adopters 23) linear    false effect -1.4% (SE 1.7) [-4.6, +1.9] p=0.400
+l_mfg  H=8 (adopters 23) quadratic false effect -7.2% (SE 4.0) [-14.2, +0.3] p=0.061
+l_mfg  H=3 (adopters 23, H=8 sample) linear    false effect -0.2% (SE 0.9) [-1.9, +1.5] p=0.789
+l_mfg  H=3 (adopters 23, H=8 sample) quadratic false effect -0.6% (SE 1.1) [-2.7, +1.5] p=0.562
+l_mfg  H=5 (adopters 23, H=8 sample) linear    false effect -0.4% (SE 1.5) [-3.3, +2.7] p=0.817
+l_mfg  H=5 (adopters 23, H=8 sample) quadratic false effect -1.9% (SE 1.9) [-5.5, +1.8] p=0.305
+l_ei   H=3 (adopters 27) linear    false effect -0.4% (SE 1.6) [-3.4, +2.7] p=0.791
+l_ei   H=3 (adopters 27) quadratic false effect +0.3% (SE 2.3) [-4.1, +4.9] p=0.907
+l_ei   H=5 (adopters 24) linear    false effect -1.6% (SE 2.7) [-6.7, +3.8] p=0.555
+l_ei   H=5 (adopters 24) quadratic false effect -1.0% (SE 4.0) [-8.5, +7.1] p=0.801
+l_ei   H=8 (adopters 23) linear    false effect -4.0% (SE 3.2) [-9.9, +2.3] p=0.211
+l_ei   H=8 (adopters 23) quadratic false effect -4.9% (SE 7.5) [-17.9, +10.2] p=0.506
+l_ei   H=3 (adopters 23, H=8 sample) linear    false effect -0.9% (SE 1.6) [-4.0, +2.2] p=0.555
+l_ei   H=3 (adopters 23, H=8 sample) quadratic false effect +0.5% (SE 2.6) [-4.6, +5.8] p=0.856
+l_ei   H=5 (adopters 23, H=8 sample) linear    false effect -2.3% (SE 2.8) [-7.5, +3.3] p=0.422
+l_ei   H=5 (adopters 23, H=8 sample) quadratic false effect -2.8% (SE 3.9) [-10.0, +4.9] p=0.468

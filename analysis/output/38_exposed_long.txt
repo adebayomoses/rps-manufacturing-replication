@@ -1,0 +1,198 @@
+
+== exposed long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe  0.0097 0.1074   1.0 -18.2  24.6 0.928       30       18
+          imp_trend -0.0052 0.0867  -0.5 -16.1  17.9 0.952       30       18
+           imp_none  0.0248 0.1318   2.5 -20.8  32.7 0.851       30       18
+               sdid -0.0314 0.0711  -3.1 -15.7  11.4 0.659       30       18
+      sdid_placebo3 -0.0350 0.0415  -3.4 -11.0   4.7 0.399       30       18
+ pre_trend_per_year -0.0028 0.0099  -0.3  -2.2   1.7 0.780       30       18
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== exposed long level ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.0703 0.1011  -6.8 -23.5  13.6 0.487       30       18
+          imp_trend  0.0355 0.0894   3.6 -13.0  23.5 0.692       30       18
+           imp_none -0.0685 0.1175  -6.6 -25.8  17.6 0.560       30       18
+               sdid -0.0236 0.0850  -2.3 -17.3  15.4 0.782       30       18
+      sdid_placebo3 -0.0379 0.0375  -3.7 -10.5   3.6 0.312       30       18
+ pre_trend_per_year -0.0097 0.0099  -1.0  -2.9   1.0 0.329       30       18
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== paper_mills long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.0179 0.1313  -1.8 -24.1  27.1 0.891       24       12
+          imp_trend -0.2880 0.2787 -25.0 -56.6  29.5 0.301       24       12
+           imp_none -0.0443 0.1575  -4.3 -29.7  30.3 0.778       24       12
+               sdid -0.0257 0.1359  -2.5 -25.3  27.2 0.850       24       12
+      sdid_placebo3  0.0969 0.1468  10.2 -17.4  46.9 0.509       24       12
+ pre_trend_per_year  0.0056 0.0186   0.6  -3.0   4.3 0.763       24       12
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== gases_chemicals long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe  0.1194 0.1268  12.7 -12.1  44.5 0.346       27       15
+          imp_trend  0.0670 0.1859   6.9 -25.7  53.9 0.718       27       15
+           imp_none  0.1691 0.1431  18.4 -10.5  56.8 0.238       27       15
+               sdid  0.2075 0.1390  23.1  -6.3  61.6 0.136       27       15
+      sdid_placebo3 -0.0197 0.0874  -2.0 -17.4  16.4 0.821       27       15
+ pre_trend_per_year  0.0082 0.0172   0.8  -2.5   4.3 0.632       27       15
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== steel_foundries long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.1272 0.1243 -11.9 -31.0  12.3 0.306       25       14
+          imp_trend -0.1839 0.1596 -16.8 -39.1  13.8 0.249       25       14
+           imp_none -0.1348 0.1511 -12.6 -35.0  17.5 0.372       25       14
+               sdid -0.0923 0.1259  -8.8 -28.8  16.7 0.463       25       14
+      sdid_placebo3 -0.0737 0.0700  -7.1 -19.0   6.6 0.292       25       14
+ pre_trend_per_year -0.0033 0.0172  -0.3  -3.6   3.1 0.849       25       14
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== glass long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.1426 0.1436 -13.3 -34.6  14.9 0.321       25       12
+          imp_trend -0.0864 0.2497  -8.3 -43.8  49.6 0.729       25       12
+           imp_none -0.1058 0.1478 -10.0 -32.7  20.2 0.474       25       12
+               sdid  0.0203 0.1428   2.1 -22.9  35.0 0.887       25       12
+      sdid_placebo3 -0.0112 0.0846  -1.1 -16.2  16.7 0.895       25       12
+ pre_trend_per_year -0.0021 0.0174  -0.2  -3.6   3.3 0.906       25       12
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== other_exposed long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe  0.0725 0.0840   7.5  -8.8  26.8 0.388       30       16
+          imp_trend -0.1525 0.1269 -14.1 -33.0  10.1 0.229       30       16
+           imp_none  0.0705 0.1044   7.3 -12.5  31.7 0.500       30       16
+               sdid  0.0624 0.1184   6.4 -15.6  34.2 0.598       30       16
+      sdid_placebo3  0.0590 0.0869   6.1 -10.5  25.8 0.497       30       16
+ pre_trend_per_year  0.0049 0.0088   0.5  -1.2   2.2 0.578       30       16
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== nonferrous long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.1270 0.2048 -11.9 -41.1  31.6 0.535       16        8
+          imp_trend  0.0299 0.2634   3.0 -38.5  72.7 0.909       16        8
+           imp_none -0.2575 0.2054 -22.7 -48.3  15.6 0.210       16        8
+               sdid -0.1880 0.1947 -17.1 -43.4  21.4 0.334       16        8
+      sdid_placebo3 -0.0298 0.1547  -2.9 -28.3  31.4 0.847       16        8
+ pre_trend_per_year -0.0110 0.0303  -1.1  -6.8   5.0 0.716       16        8
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== cement_lime long gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.2514 0.1541 -22.2 -42.5   5.2 0.103        9        6
+          imp_trend  0.0580 0.2500   6.0 -35.1  73.0 0.816        9        6
+           imp_none -0.2925 0.1828 -25.4 -47.8   6.8 0.110        9        6
+               sdid -0.2075 0.2148 -18.7 -46.7  23.8 0.334        9        6
+      sdid_placebo3 -0.1461 0.1235 -13.6 -32.2  10.1 0.237        9        6
+ pre_trend_per_year -0.0354 0.0161  -3.5  -6.5  -0.4 0.028        9        6
+ failed
+  <int>
+      2
+      2
+      2
+      2
+      2
+      2
+
+== exposed short gap ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.0223 0.0930  -2.2 -18.5  17.3 0.810       26       18
+          imp_trend  0.3135 0.1400  36.8   4.0  80.0 0.025       22       18
+           imp_none -0.0267 0.1256  -2.6 -23.9  24.5 0.831       22       18
+               sdid -0.0075 0.1115  -0.7 -20.2  23.5 0.946       22       18
+      sdid_placebo3 -0.0600 0.0488  -5.8 -14.4   3.6 0.219       22       18
+ pre_trend_per_year -0.0231 0.0126  -2.3  -4.7   0.2 0.067       22       18
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0
+
+== exposed short level ==
+                est       b     se   pct    lo    hi     p adopters controls
+             <char>   <num>  <num> <num> <num> <num> <num>    <int>    <int>
+               twfe -0.0777 0.0883  -7.5 -22.2  10.0 0.379       26       18
+          imp_trend  0.2736 0.1367  31.5   0.6  71.9 0.045       22       18
+           imp_none -0.1030 0.1191  -9.8 -28.6  13.9 0.387       22       18
+               sdid -0.0250 0.1112  -2.5 -21.6  21.3 0.822       22       18
+      sdid_placebo3 -0.0704 0.0486  -6.8 -15.3   2.5 0.147       22       18
+ pre_trend_per_year -0.0299 0.0134  -2.9  -5.5  -0.4 0.025       22       18
+ failed
+  <int>
+      0
+      0
+      0
+      0
+      0
+      0

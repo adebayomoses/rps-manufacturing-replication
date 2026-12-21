@@ -1,0 +1,37 @@
+1990 rows 49  missing:  
+states 49  adopters 31 
+sl ~ A                   gap -2.26 (0.62)
+sl ~ A + x1              gap -1.74 (0.63)
+sl ~ A + x2              gap -2.25 (0.61)
+sl ~ A + x3              gap -1.94 (0.63)
+sl ~ A + x1 + x2 + x3    gap -1.28 (0.56)
+        tr     cv     H           b         se  fail   pct    lo    hi     p
+    <lgcl> <lgcl> <int>       <num>      <num> <int> <num> <num> <num> <num>
+ 1:  FALSE  FALSE     0 -0.09509880 0.04255995     0  -9.1 -16.3  -1.2 0.025
+ 2:  FALSE  FALSE     5 -0.06473646 0.02379065     0  -6.3 -10.5  -1.8 0.007
+ 3:  FALSE  FALSE     8 -0.07673220 0.03022798     0  -7.4 -12.7  -1.7 0.011
+ 4:  FALSE   TRUE     0 -0.01681205 0.03502008     0  -1.7  -8.2   5.3 0.631
+ 5:  FALSE   TRUE     5 -0.02719484 0.01936585     0  -2.7  -6.3   1.1 0.160
+ 6:  FALSE   TRUE     8 -0.03775845 0.02823073     0  -3.7  -8.9   1.8 0.181
+ 7:   TRUE  FALSE     0  0.03139105 0.02524410     0   3.2  -1.8   8.4 0.214
+ 8:   TRUE  FALSE     5  0.01973280 0.02194324     0   2.0  -2.3   6.5 0.369
+ 9:   TRUE  FALSE     8  0.03685687 0.02566631     0   3.8  -1.3   9.1 0.151
+10:   TRUE   TRUE     0  0.01582225 0.03190370     0   1.6  -4.6   8.2 0.620
+11:   TRUE   TRUE     5  0.01511206 0.02413067     0   1.5  -3.2   6.4 0.531
+12:   TRUE   TRUE     8  0.02685801 0.03270466     0   2.7  -3.7   9.5 0.412
+TWFE -9.1 se 0.037 p 0.013 
+TWFE -6 se 0.038 p 0.11 
+TWFE -3.3 se 0.026 p 0.2 
+incomplete: CT  late g: VA 
+~1 dr nevertreated : ATT -5.6% (SE 0.028) pre: 6.9 5.9 4.3 3.2 2 1.3 0.6 | missing 0/363 
+~1 dr notyettreated : ATT -4.6% (SE 0.026) pre: 5.1 3.5 2.2 1.6 0.8 0.4 0.3 | missing 0/363 
+~1 reg nevertreated : ATT -5.6% (SE 0.028) pre: 6.9 5.9 4.3 3.2 2 1.3 0.6 | missing 0/363 
+~1 reg notyettreated : ATT -4.6% (SE 0.026) pre: 5.1 3.5 2.2 1.6 0.8 0.4 0.3 | missing 0/363 
+~x1 dr nevertreated : ATT -10.2% (SE 0.037) pre: 8 6.6 3.6 2.1 1.3 1 -0.2 | missing 0/363 
+~x1 dr notyettreated : ATT -7.9% (SE 0.035) pre: 5.4 2.6 0.9 0.4 0.1 -0.3 -0.5 | missing 0/363 
+~x1 reg nevertreated : ATT -6.1% (SE 0.039) pre: 5.8 4.6 2.6 1.6 0.7 0.3 -0.2 | missing 0/363 
+~x1 reg notyettreated : ATT -4.8% (SE 0.034) pre: 4.5 2.3 1 0.7 0.3 -0.1 -0.2 | missing 0/363 
+~x1 + x2 + x3 dr nevertreated : ATT -1.7% (SE 0.023) pre: 3.6 2.7 0.4 -0.3 -0.6 -1.1 -1.4 | missing 64/363 
+~x1 + x2 + x3 dr notyettreated : ATT -0.6% (SE 0.021) pre: 3.6 1.5 0.1 -0.2 -0.5 -1.3 -1.4 | missing 64/363 
+~x1 + x2 + x3 reg nevertreated : ATT -2.2% (SE 0.023) pre: 1.9 0.9 -0.7 -0.7 -0.8 -0.9 -1.1 | missing 0/363 
+~x1 + x2 + x3 reg notyettreated : ATT -1.2% (SE 0.022) pre: 2.8 0.7 -0.4 -0.2 -0.5 -0.6 -0.8 | missing 0/363 

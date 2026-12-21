@@ -1,0 +1,11 @@
+== A. Imputation without state trends, ATT(0-12), block bootstrap SE (499) ==
+l_mfg  year effects               -0.1011 (0.0426) = -9.6%  adopters = 32
+l_mfg  division-by-year effects   -0.1270 (0.0370) = -11.9%  adopters = 29
+l_ei   year effects               -0.1008 (0.0562) = -9.6%  adopters = 32
+l_ei   division-by-year effects   -0.0553 (0.0601) = -5.4%  adopters = 29
+
+== B. TWFE, state-clustered SE ==
+l_mfg  state + year           -0.0958 (0.0367) p = 0.012 = -9.1%
+l_mfg  state + division^year  -0.0898 (0.0298) p = 0.004 = -8.6%
+l_ei   state + year           -0.0821 (0.0498) p = 0.106 = -7.9%
+l_ei   state + division^year  -0.0439 (0.0500) p = 0.385 = -4.3%

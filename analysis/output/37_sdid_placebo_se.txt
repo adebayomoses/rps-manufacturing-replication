@@ -1,0 +1,14 @@
+
+== l_mfg: estimate -0.0213 = -2.1% ==
+P1 cohort-by-cohort, not rescaled  SE 0.0181  95% CI [-5.5, +1.4]%  mean placebo +0.0042
+P2 half-sample, rescaled           SE 0.0239  95% CI [-6.6, +2.6]%  mean placebo +0.0060
+   (P2 unscaled SD 0.0380, factor 0.629)
+P1 two-sided placebo p = 0.257; P1 2.5/97.5 pct of placebos: -0.0293 / +0.0414
+P1 SD by cohort: 1997=0.053 1998=0.079 1999=0.06 2002=0.097 2004=0.047 2005=0.06 2006=0.064 2007=0.045 2008=0.053 2009=0.036 2015=0.056 2020=0.039 
+
+== l_ei: estimate -0.0347 = -3.4% ==
+P1 cohort-by-cohort, not rescaled  SE 0.0302  95% CI [-9.0, +2.5]%  mean placebo +0.0071
+P2 half-sample, rescaled           SE 0.0408  95% CI [-10.8, +4.6]%  mean placebo +0.0123
+   (P2 unscaled SD 0.0650, factor 0.629)
+P1 two-sided placebo p = 0.266; P1 2.5/97.5 pct of placebos: -0.0506 / +0.0684
+P1 SD by cohort: 1997=0.099 1998=0.198 1999=0.137 2002=0.175 2004=0.077 2005=0.097 2006=0.071 2007=0.058 2008=0.07 2009=0.061 2015=0.087 2020=0.075 

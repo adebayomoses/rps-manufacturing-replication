@@ -1,0 +1,21 @@
+naics,name,share,ship_bn,group
+331313,Alumina refining and primary aluminum production,14.388203116765,4.506275,nonferrous
+325120,Industrial gas manufacturing,12.0218281616306,8.758044,gases_chemicals
+327310,Cement manufacturing,7.4044357829681,8.699569,cement_lime
+312113,Ice manufacturing,5.90217106736149,0.844147,other_exposed
+327213,Glass container manufacturing,4.7697153845881,5.074286,glass
+327410,Lime manufacturing,4.69921486736639,2.19326,cement_lime
+325180,Other basic inorganic chemical manufacturing,4.16503384352005,28.243516,gases_chemicals
+334413,Semiconductor and related device manufacturing,3.9674017234256,47.018682,other_exposed
+321219,Reconstituted wood product manufacturing,3.74686576121033,7.545293,other_exposed
+327212,Other pressed and blown glass and glassware manufacturing,3.70926056525227,3.404533,glass
+331511,Iron foundries,3.68661987627686,9.005268,steel_foundries
+326160,Plastics bottle manufacturing,3.63790672408216,10.977989,other_exposed
+313110,"Fiber, yarn, and thread mills",3.51719185233737,7.178255,other_exposed
+322130,Paperboard mills,3.43759860019069,28.996521,paper_mills
+327993,Mineral wool manufacturing,3.41844338042316,6.100964,glass
+32212,Paper mills,3.22724869681051,41.937301,paper_mills
+325311,Nitrogenous fertilizer manufacturing,3.19939898010629,6.434396,gases_chemicals
+331410,Nonferrous metal (except aluminum) smelting and refining,3.12429187366621,8.768739,nonferrous
+331110,Iron and steel mills and ferroalloy manufacturing,3.10616432372101,79.606413,steel_foundries
+335991,Carbon and graphite product manufacturing,3.00512906375734,3.129616,other_exposed
